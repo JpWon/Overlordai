@@ -1,0 +1,52 @@
+{
+  "slug": "anri-of-astora-questline",
+  "game": "dark-souls-iii",
+  "game_title": "DARK SOULS III",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/374320/",
+  "query": "anri of astora questline in dark souls iii: who anri of astora is and how overlord helps",
+  "title": "Anri of Astora Questline Guide | Dark Souls III | Overlord AI",
+  "meta_desc": "Discover who Anri of Astora is in Dark Souls III, where to find them, and how Overlord AI helps you navigate their questline without spoilers.",
+  "published_at": "2026-11-30",
+  "atlas": {
+    "app_id": "374320",
+    "updated": "2026-10-17"
+  },
+  "intro": "In the grim world of Lothric, you'll cross paths with many memorable characters, and Anri of Astora is certainly one of them. This determined knight has their own journey to undertake, and players who find them can become a part of their story. Meeting Anri opens up a questline that runs parallel to your own adventure.",
+  "intro_ref": [
+    "npc/anri_of_astora"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Anri of Astora?",
+      "text": "Anri of Astora is a knight you first encounter in the Road of Sacrifices, a treacherous path in the land of Lothric. You can find them resting near the Halfway Fortress bonfire, a welcome checkpoint in this dangerous area. When you speak with them, you'll learn that they are on a significant quest of their own. Engaging with Anri here and hearing their story is what kicks off their questline, intertwining their fate with yours as you both progress through the world. The Road of Sacrifices itself serves as a junction, connecting to several other important regions like the Undead Settlement, the Cathedral of the Deep, and Farron Keep, making it a central point for many unfolding stories.",
+      "atlas_ref": [
+        "npc/anri_of_astora",
+        "rooms/road_of_sacrifices"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Navigating a complex questline like Anri's without missing key moments can be challenging. Overlord AI acts as your personal, live game guidebook to make sure you don't miss a thing. When you meet and talk to Anri of Astora, Overlord recognizes them instantly and starts tracking your progress in their specific storyline. It doesn't give you a long list of steps to memorize. Instead, as you play and reach the right location for the next part of the quest, Overlord will let you know what to do right then and there. To help you avoid accidentally failing the quest, the AI provides one crucial heads-up if you are about to make a decision that could lock you out of it. Most importantly, it will never spoil what’s coming up beyond the very next step, keeping the discovery and surprise of the journey intact.",
+      "atlas_ref": [
+        "npc/anri_of_astora"
+      ]
+    }
+  ],
+  "outro": "Following Anri's path offers a unique narrative experience within the larger world of Dark Souls III, adding another layer of depth to your adventure in Lothric.",
+  "outro_ref": [
+    "npc/anri_of_astora",
+    "rooms/road_of_sacrifices"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
