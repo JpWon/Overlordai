@@ -27,6 +27,16 @@
       ],
       "destination": "https://www.overlordai.co/:path*",
       "permanent": true
+    },
+    {
+      "source": "/discord",
+      "destination": "https://discord.gg/ZPZeJDAw9C",
+      "permanent": false
+    },
+    {
+      "source": "/reddit",
+      "destination": "https://www.reddit.com/r/OverlordAI_Co/",
+      "permanent": false
     }
   ],
   "rewrites": [
