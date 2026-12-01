@@ -37,6 +37,26 @@
       "source": "/reddit",
       "destination": "https://www.reddit.com/r/OverlordAI_Co/",
       "permanent": false
+    },
+    {
+      "source": "/Discord",
+      "destination": "https://discord.gg/ZPZeJDAw9C",
+      "permanent": false
+    },
+    {
+      "source": "/DISCORD",
+      "destination": "https://discord.gg/ZPZeJDAw9C",
+      "permanent": false
+    },
+    {
+      "source": "/Reddit",
+      "destination": "https://www.reddit.com/r/OverlordAI_Co/",
+      "permanent": false
+    },
+    {
+      "source": "/REDDIT",
+      "destination": "https://www.reddit.com/r/OverlordAI_Co/",
+      "permanent": false
     }
   ],
   "rewrites": [
