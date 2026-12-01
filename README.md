@@ -14,7 +14,7 @@
   <a href="https://www.overlordai.co/"><img src="https://img.shields.io/badge/Official_Website-overlordai.co-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"></a>
   <a href="https://www.overlordai.co/plans.html"><img src="https://img.shields.io/badge/Get_Started-Free_Demo-10b981?style=for-the-badge" alt="Get Started"></a>
   <img src="https://img.shields.io/badge/Platform-Windows_%7C_Linux-blue?style=for-the-badge&logo=linux&logoColor=white" alt="Platform Support">
-  <a href="https://discord.gg/overlordai"><img src="https://img.shields.io/badge/Community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community"></a>
+  <a href="https://discord.gg/qsFPWsY2B"><img src="https://img.shields.io/badge/Community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community"></a>
 </p>
 
 ---
