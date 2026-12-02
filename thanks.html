@@ -3,8 +3,8 @@
 <head>
 <!-- Cookie consent: loads Google Ads and Reddit Ads only when allowed -->
 <script src="assets/consent.js"></script>
-<!-- Ad tags: page visit only. No purchase or affiliate conversion fires here until a real
-     Paddle transaction can be confirmed (the old payment-provider success code fired one on every visit). -->
+<!-- Ad tags: page visit here. The Google Ads "Paid subscription" conversion fires near the end of the page,
+     only on Creem's return (?checkout=<id>&plan=<plan>), never on ?plan=demo. -->
 <script>
   gtag('js', new Date());
   gtag('config', 'AW-18496558698');
@@ -777,6 +777,29 @@
 </script>
 <script src="/assets/funnel-config.js"></script>
 <script src="/assets/funnel.js" defer></script>
+<script>
+/* Google Ads "Paid subscription" (JP 2026-12-02): Creem's product Return URL brings every paying customer here as
+   /thanks?checkout=<checkout_id>&plan=<plan>. Same rules as checkout.html?paid=1: listed price as the value, and the
+   yearly Standard plan (sub_year) is never counted (the 100%-off free-year codes live there). The checkout id is the
+   transaction id, so funnel.js sends it once per checkout on this browser and Google drops repeats.
+   funnel.js loads deferred, after this script: wait for it (up to 5 s, inside the 6 s redirect) rather than skip. */
+(() => {
+  const q = new URLSearchParams(location.search);
+  const plan = (q.get('plan') || '').toLowerCase();
+  const checkoutId = q.get('checkout') || q.get('checkout_id') || '';
+  if (!checkoutId || plan === 'demo' || document.documentElement.classList.contains('is-demo')) return;
+  const PRICES = { sub: 14.99, pro: 39.99, pro_year: 399.99 };          // checkout.html PRODUCTS; sub_year: never counted
+  const ALIAS = { standard: 'sub', standard_year: 'sub_year' };          // the plan_id names, in case Creem sends those
+  const key = ALIAS[plan] || plan;
+  if (!Object.prototype.hasOwnProperty.call(PRICES, key)) return;       // sub_year or an unknown plan: not counted
+  const started = Date.now();
+  (function fire() {
+    const f = window.OverlordFunnel;
+    if (f && typeof f.purchase === 'function') { try { f.purchase(checkoutId, PRICES[key], 'USD'); } catch (_) {} return; }
+    if (Date.now() - started < 5000) setTimeout(fire, 100);
+  })();
+})();
+</script>
   <script src="/assets/theme-transition.js" defer></script>
 </body>
 </html>
