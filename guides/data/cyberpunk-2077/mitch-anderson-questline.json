@@ -1,0 +1,61 @@
+{
+  "slug": "mitch-anderson-questline",
+  "game": "cyberpunk-2077",
+  "game_title": "Cyberpunk 2077",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1091500/",
+  "query": "mitch anderson questline in cyberpunk 2077: who mitch anderson is and how overlord helps",
+  "title": "Cyberpunk 2077 Mitch Anderson Quest Guide | Overlord AI",
+  "meta_desc": "Find out who Mitch Anderson is in Cyberpunk 2077, where to find him in the Badlands, and what his questline is about. Learn how Overlord AI can help.",
+  "published_at": "2026-12-02",
+  "atlas": {
+    "app_id": "1091500",
+    "updated": "2026-11-02"
+  },
+  "intro": "In the sprawling deserts outside Night City, you'll find communities of Nomads, each with their own stories. One such character is Mitch Anderson, a Nomad you can meet in the Eastern Badlands. His personal questline is a memorable send-off that offers a glimpse into the tight-knit bonds of his clan and leads to further opportunities in the wastes.",
+  "intro_ref": [
+    "npc/mitch_anderson",
+    "rooms/eastern_badlands"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Mitch Anderson?",
+      "text": "Mitch Anderson is a Nomad found in the Eastern Badlands region. You'll encounter him at the Nomad Camp, a central hub for his clan. The area is also frequented by other key figures like Panam Palmer and the fixer Dakota Smith, making it a lively spot. The Eastern Badlands itself is an optional area you can explore, with a checkpoint at Rocky Ridge that connects to other parts of the Badlands and the Rancho Coronado district.",
+      "atlas_ref": [
+        "npc/mitch_anderson",
+        "rooms/eastern_badlands",
+        "npc/panam_palmer",
+        "npc/dakota_smith"
+      ]
+    },
+    {
+      "heading": "What is his story about?",
+      "text": "Mitch's quest, known as \"I'll Fly Away,\" centers around a send-off for a fallen comrade. By engaging with him during this quest, you participate in a meaningful Nomad ritual. Completing this storyline doesn't just wrap up this emotional moment; it also unlocks access to other side quests in the region. As a token for your involvement, Mitch rewards you with his knife, an iconic weapon called Stinger.",
+      "atlas_ref": [
+        "npc/mitch_anderson"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guidebook to make sure you don't miss out on Mitch's story. When you first meet Mitch, Overlord recognizes him and activates guidance for his questline. It keeps track of your progress without you having to do anything. When you arrive at a location that moves the quest forward, the AI tells you what the next step is. It will also give you one clear heads-up if you are about to do something that could lock you out of the questline permanently. Overlord never spoils the story, only showing you what you need for the immediate step ahead, so you can experience Mitch's journey for yourself.",
+      "atlas_ref": [
+        "npc/mitch_anderson"
+      ]
+    }
+  ],
+  "outro": "Following Mitch's questline is a great way to dive deeper into the Nomad lifestyle and unlock more content in the Badlands.",
+  "outro_ref": [
+    "npc/mitch_anderson"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
