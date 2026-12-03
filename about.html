@@ -63,17 +63,19 @@
       "name": "Overlord AI",
       "legalName": "Primus Enterprises LLC",
       "url": "https://www.overlordai.co/",
-      "founder": {"@id": "https://www.overlordai.co/about.html#founder"},
+      "email": "info@overlordai.co",
+      "foundingDate": "2026-10-16",
+      "foundingLocation": {"@type": "Place", "name": "Florida, United States"},
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.overlordai.co/about.html#founder",
+        "name": "Jerrold Primus",
+        "alternateName": "JP",
+        "jobTitle": "Founder and Managing Member",
+        "worksFor": {"@id": "https://www.overlordai.co/#organization"},
+        "sameAs": ["https://www.linkedin.com/in/jprimus1/"]
+      },
       "sameAs": ["https://www.linkedin.com/company/146980955/", "https://www.youtube.com/@OverlordAI-Co", "https://www.reddit.com/r/OverlordAI_Co/"]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.overlordai.co/about.html#founder",
-      "name": "Jerrold Primus",
-      "alternateName": "JP",
-      "jobTitle": "Founder",
-      "worksFor": {"@id": "https://www.overlordai.co/#organization"},
-      "sameAs": ["https://www.linkedin.com/in/jprimus1/"]
     }
   ]
 }
@@ -995,6 +997,11 @@
   .ab-founder .plan__list{margin-bottom:.4rem;font-size:.9rem;line-height:1.55;}
   .lg p.ab-founder__sole{margin-top:.2rem;padding-top:1rem;border-top:1px solid var(--neutral-alpha-weak);
     font-size:.9rem;line-height:1.55;color:inherit;max-width:none;}
+  .ab-founder__photo{display:block;width:7.5rem;height:7.5rem;margin-top:2.2rem;object-fit:cover;
+    border:1px solid var(--neutral-alpha-weak);}
+  .lg p.ab-founder__co{margin-top:.6rem;font-size:.9rem;line-height:1.55;color:inherit;max-width:none;}
+  .lg p.ab-founder__contact{margin-top:.6rem;font-size:.9rem;line-height:1.55;color:inherit;max-width:none;}
+  .ab-founder__contact a{color:inherit;}
   .plan.in:hover .ab-founder__sole{border-top-color:color-mix(in srgb,var(--page-background) 16%,transparent);}
   .lg p.ab-intro{margin-top:1.2rem;font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.65;color:var(--neutral-on-background-strong);max-width:46rem;}
   .ab-founder__link{display:inline-flex;gap:.6rem;align-items:center;margin-top:1.2rem;align-self:flex-start;
@@ -1122,11 +1129,14 @@
 
 <!-- 3 · The founder -->
 <section id="founder">
-  <h2>The founder</h2>
+  <h2>Leadership</h2>
   <article class="plan rv ab-founder">
     <div class="orb"></div>
-    <div class="plan__top"><span>Founder</span><span>Orlando, FL</span></div>
+    <div class="plan__top"><span>Founder and Managing Member</span><span>Orlando, FL</span></div>
+    <!-- TODO(JP): drop the headshot file at /images/founder-jp-primus.jpg (square works best). Until the file exists, the image removes itself so no broken icon shows. -->
+    <img class="ab-founder__photo" src="/images/founder-jp-primus.jpg" alt="Jerrold Primus, Founder and Managing Member of Primus Enterprises LLC" width="320" height="320" loading="lazy" onerror="this.remove()">
     <div class="plan__name">Jerrold Primus</div>
+    <p class="ab-founder__co">Primus Enterprises LLC, d/b/a Overlord AI &mdash; founded October 16, 2026, Florida, United States.</p>
     <ul class="plan__list">
       <li>Fifteen years in the Orlando entrepreneur scene.</li>
       <li>Operations analyst at Amazon, where he studied cloud architecture the whole time.</li>
@@ -1135,7 +1145,8 @@
       <li>Known for coming out of the block with innovations before anyone else sees them.</li>
     </ul>
     <p class="ab-founder__sole">Jerrold Primus is the sole founder and sole member of Primus Enterprises LLC.</p>
-    <a class="ab-founder__link" href="https://www.linkedin.com/in/jprimus1/" target="_blank" rel="noopener">LinkedIn <span class="arr">&rarr;</span></a>
+    <p class="ab-founder__contact">Contact: <a href="mailto:info@overlordai.co">info@overlordai.co</a></p>
+    <a class="ab-founder__link" href="https://www.linkedin.com/in/jprimus1/" target="_blank" rel="noopener">LinkedIn &mdash; Jerrold Primus, Founder <span class="arr">&rarr;</span></a>
   </article>
 </section>
 
