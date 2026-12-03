@@ -38,7 +38,7 @@
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <script>
   /* theme init — matches site contract: localStorage "data-theme" */
-  document.documentElement.setAttribute('data-theme', localStorage.getItem('data-theme') || 'dark');
+  document.documentElement.setAttribute('data-theme', localStorage.getItem('data-theme') || (matchMedia('(max-width:1024px), (hover:none) and (pointer:coarse)').matches ? 'light' : 'dark'));
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
