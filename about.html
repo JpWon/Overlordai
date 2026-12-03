@@ -1002,6 +1002,11 @@
   .lg p.ab-founder__co{margin-top:.6rem;font-size:.9rem;line-height:1.55;color:inherit;max-width:none;}
   .lg p.ab-founder__contact{margin-top:.6rem;font-size:.9rem;line-height:1.55;color:inherit;max-width:none;}
   .ab-founder__contact a{color:inherit;}
+  .ab-founder__head{display:flex;align-items:center;gap:1.2rem;margin-top:2.2rem;}
+  .ab-founder__head .ab-founder__photo{flex:none;margin-top:0;}
+  .ab-founder__who{min-width:0;}
+  .ab-founder__head .plan__name{margin-top:0;}
+  @media (max-width:600px){ .ab-founder__head{gap:.9rem;align-items:flex-start;} .ab-founder__head .ab-founder__photo{width:4.5rem;height:4.5rem;} }
   .plan.in:hover .ab-founder__sole{border-top-color:color-mix(in srgb,var(--page-background) 16%,transparent);}
   .lg p.ab-intro{margin-top:1.2rem;font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.65;color:var(--neutral-on-background-strong);max-width:46rem;}
   .ab-founder__link{display:inline-flex;gap:.6rem;align-items:center;margin-top:1.2rem;align-self:flex-start;
@@ -1134,9 +1139,13 @@
     <div class="orb"></div>
     <div class="plan__top"><span>Founder and Managing Member</span><span>Orlando, FL</span></div>
     <!-- Headshot kept small on purpose (JP, 2026-12-03); if the file is ever removed, the image removes itself so no broken icon shows. -->
-    <img class="ab-founder__photo" src="/images/founder-jp-primus.jpg" alt="Jerrold Primus, Founder and Managing Member of Primus Enterprises LLC" width="240" height="240" loading="lazy" onerror="this.remove()">
-    <div class="plan__name">Jerrold Primus</div>
-    <p class="ab-founder__co">Primus Enterprises LLC, d/b/a Overlord AI &mdash; founded October 16, 2026, Florida, United States.</p>
+    <div class="ab-founder__head">
+      <img class="ab-founder__photo" src="/images/founder-jp-primus.jpg" alt="Jerrold Primus, Founder and Managing Member of Primus Enterprises LLC" width="240" height="240" loading="lazy" onerror="this.remove()">
+      <div class="ab-founder__who">
+        <div class="plan__name">Jerrold Primus</div>
+        <p class="ab-founder__co">Primus Enterprises LLC, d/b/a Overlord AI &mdash; founded October 16, 2026, Florida, United States.</p>
+      </div>
+    </div>
     <ul class="plan__list">
       <li>Fifteen years in the Orlando entrepreneur scene.</li>
       <li>Operations analyst at Amazon, where he studied cloud architecture the whole time.</li>
