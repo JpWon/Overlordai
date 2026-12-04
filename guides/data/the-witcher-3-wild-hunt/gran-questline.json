@@ -1,0 +1,55 @@
+{
+  "slug": "gran-questline",
+  "game": "the-witcher-3-wild-hunt",
+  "game_title": "The Witcher 3: Wild Hunt",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/292030/",
+  "query": "gran questline in the witcher 3: wild hunt: who gran is and how overlord helps",
+  "title": "Gran Questline Guide for The Witcher 3 | Overlord AI",
+  "meta_desc": "Learn about Gran in The Witcher 3. Find out who she is, where to meet her in Crookback Bog, and how Overlord AI helps you navigate her story.",
+  "published_at": "2026-12-04",
+  "atlas": {
+    "app_id": "292030",
+    "updated": "2026-10-21"
+  },
+  "intro": "In the murky and dangerous swamps of Velen, you'll come across many memorable characters, and Gran is certainly one of them. She is a figure found in the unsettling region of Crookback Bog, a place known for its treacherous paths and hidden secrets. The area itself is a significant location, connecting to other points of interest like Oreton, Downwarren, and the mysterious Whispering Hillock. Getting there is made a bit easier thanks to the Orphanage of Crookback Bog signpost, which acts as a convenient travel point.",
+  "intro_ref": [
+    "npc/gran",
+    "rooms/crookback_bog"
+  ],
+  "steps": [
+    {
+      "heading": "Who Is Gran and What Is Her Story?",
+      "text": "Players first meet Gran at an isolated orphanage hut located deep within Crookback Bog. This encounter happens during a main quest called \"Ladies of the Wood.\" She isn't the only person you might see around this area; other characters like Johnny and Leslav are also found nearby, along with potential loot such as a Foglet trophy and a sword named Carabella. Gran's personal story involves the player's interaction with her and ultimately leads to obtaining a mysterious Sealed bottle. Her presence and the events at the orphanage are a key part of the larger narrative unfolding in Velen, tying into the strange powers that govern the bog.",
+      "atlas_ref": [
+        "npc/gran",
+        "npc/johnny",
+        "npc/leslav",
+        "loot/foglet_trophy",
+        "loot/carabella"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is a live game guidebook that assists you as you play. When you approach Gran and start a conversation, Overlord recognizes her and understands where you are in her story. It keeps track of your progress without you having to do anything. When you reach the correct place for the next part of her questline, the AI will provide the next step, ensuring you know what to do without getting lost in the swamp. It also gives you a single, timely heads-up if you are about to do something that could close off this storyline for good. Overlord is designed to help you experience the full story, providing just the information you need and never spoiling anything beyond your immediate next step.",
+      "atlas_ref": [
+        "npc/gran"
+      ]
+    }
+  ],
+  "outro": "Meeting Gran is a memorable moment in Velen, adding another layer to the grim and fascinating world of The Witcher 3.",
+  "outro_ref": [
+    "npc/gran"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-stuck-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-stuck-phone.jpg",
+    "alt": "Overlord AI: stuck? Get past the wall. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
