@@ -29,7 +29,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="description" content="Overlord AI on directories and launch platforms.">
+<meta name="description" content="Overlord AI won a CSS Design Awards Special Kudos and public awards for UI Design, UX Design and Innovation.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://www.overlordai.co/featured">
 <meta name="application-name" content="Overlord AI">
@@ -38,7 +38,7 @@
 <meta property="og:site_name" content="Overlord AI">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Overlord AI — As Featured On">
-<meta property="og:description" content="Overlord AI on directories and launch platforms.">
+<meta property="og:description" content="Overlord AI won a CSS Design Awards Special Kudos and public awards for UI Design, UX Design and Innovation.">
 <meta property="og:url" content="https://www.overlordai.co/featured">
 <meta property="og:image" content="https://www.overlordai.co/og-thumbnail.png">
 <meta property="og:image:width" content="1200">
@@ -46,7 +46,7 @@
 <meta property="og:image:alt" content="Overlord AI rooster mark on paper">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Overlord AI — As Featured On">
-<meta name="twitter:description" content="Overlord AI on directories and launch platforms.">
+<meta name="twitter:description" content="Overlord AI won a CSS Design Awards Special Kudos and public awards for UI Design, UX Design and Innovation.">
 <meta name="twitter:image" content="https://www.overlordai.co/og-thumbnail.png">
 <meta name="twitter:image:alt" content="Overlord AI rooster mark on paper">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -855,15 +855,59 @@
   .site-footer__bottom a{color:var(--neutral-on-background-weak);text-decoration:none;transition:color .35s ease;}
   .site-footer__bottom a:hover{color:var(--accent);}
 
-  /* ================= As featured on: directory badges ================= */
-  .featured__title{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(3rem,8vw,8rem);letter-spacing:-.01em;line-height:.9;text-transform:uppercase;}
-  .featured__badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.5rem;margin-top:8vh;}
-  .featured__badges img{display:block;max-width:100%;height:auto;}
-  .featured__also{margin:6vh auto 0;max-width:34rem;text-align:center;}
-  .featured__also h2{margin:0 0 .9rem;font:500 .66rem/1 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
-  .featured__also ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.6rem;}
-  .featured__also a{color:var(--neutral-on-background-strong);text-decoration:none;border-bottom:1px solid var(--neutral-alpha-medium);padding-bottom:2px;transition:border-color .35s ease;}
-  .featured__also a:hover{border-color:var(--accent);}
+  /* ================= Awards: statement left, floating depth stack right ================= */
+  .awards{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:4vw;align-items:center;max-width:1360px;margin:0 auto;min-height:calc(100vh - 73px);padding:8vh 2.5rem 10vh;}
+  @media (max-width:980px){ .awards{grid-template-columns:1fr;min-height:0;padding-top:6vh;} }
+  .awards__kicker{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
+  .awards__title{margin-top:1.4rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
+    font-size:clamp(3.6rem,8vw,8.5rem);line-height:.86;letter-spacing:-.01em;}
+  .awards__title em{font-style:normal;color:var(--accent);}
+  .awards__lede{margin-top:1.8rem;max-width:32rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5;}
+  .awards__thanks{margin-top:1.1rem;max-width:32rem;font-size:.95rem;line-height:1.6;color:var(--neutral-on-background-weak);}
+  .awards__cta{margin-top:2.4rem;}
+
+  .stack{position:relative;height:min(68vh,620px);}
+  @media (max-width:980px){ .stack{height:min(110vw,560px);} }
+  .award{
+    position:absolute;left:50%;top:50%;width:clamp(220px,24vw,340px);aspect-ratio:4/5;
+    display:block;text-decoration:none;color:#fff;
+    transform:translate(-50%,-50%) translate(var(--x,0),var(--y,0)) scale(var(--s,1));
+    filter:blur(var(--b,0px));opacity:var(--o,1);z-index:var(--z,1);
+    transition:transform 1.6s cubic-bezier(0.19,1,0.22,1),filter 1.6s ease,opacity 1.6s ease;
+  }
+  .award[data-slot="0"]{--x:0%;--y:0%;--s:1;--b:0px;--o:1;--z:4;}
+  .award[data-slot="1"]{--x:46%;--y:-38%;--s:.6;--b:3px;--o:.85;--z:3;}
+  .award[data-slot="2"]{--x:-52%;--y:30%;--s:.56;--b:4px;--o:.8;--z:2;}
+  .award[data-slot="3"]{--x:40%;--y:46%;--s:.46;--b:6px;--o:.6;--z:1;}
+  .award__float{width:100%;height:100%;animation:card-bob 7s ease-in-out infinite;animation-delay:var(--bob,0s);}
+  .award__face{
+    position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;
+    display:flex;flex-direction:column;justify-content:space-between;padding:1.3rem 1.3rem 1.2rem;
+    background:radial-gradient(120% 90% at 80% 10%,rgba(150,120,255,.55),transparent 55%),
+               radial-gradient(90% 70% at 10% 100%,rgba(60,40,200,.55),transparent 60%),#0b0820;
+    box-shadow:0 30px 60px rgba(10,6,30,.35),0 0 0 1px rgba(255,255,255,.1) inset;
+    transition:box-shadow .5s ease,transform .5s cubic-bezier(0.19,1,0.22,1);
+  }
+  .award__face::after{content:'';position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;
+    background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);}
+  .award[data-slot="0"]:hover .award__face,.award:focus-visible .award__face{transform:scale(1.03);
+    box-shadow:0 40px 80px rgba(60,30,200,.45),0 0 0 1px rgba(170,150,255,.55) inset;}
+  .award:focus-visible{outline:none;}
+  .award__org{font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75);}
+  .award__name{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,3.2vw,3rem);line-height:.92;}
+  .award__meta{display:flex;justify-content:space-between;gap:.6rem;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.8);
+    padding-top:.8rem;border-top:1px solid rgba(255,255,255,.18);}
+  .award__mono{display:block;width:100%;height:auto;}  /* official monogram, when supplied */
+  @media (max-width:980px){
+    .awards{padding-left:1.25rem;padding-right:1.25rem;}
+    .awards__title{font-size:clamp(2.6rem,11.5vw,6rem);}
+    .award{width:min(62vw,300px);}
+    .award[data-slot="1"]{--x:52%;--y:-36%;}
+    .award[data-slot="2"]{--x:-56%;--y:28%;}
+    .award[data-slot="3"]{--x:44%;--y:44%;}
+  }
+  @media (prefers-reduced-motion: reduce){ .award{transition:none;} .award__float{animation:none;} }
   @media (max-width:600px){ .pricing{padding-left:16px;padding-right:16px;} }
 </style>
 <script>
@@ -958,25 +1002,51 @@
 
 <canvas id="ambient"></canvas>
 
-<main class="pricing" id="featured">
+<main class="awards" id="featured">
 
-  <div class="pricing__head"><h1 class="featured__title">As featured on</h1></div>
-  <p class="pricing__lede">Overlord AI on directories and launch platforms.</p>
-
-  <div class="featured__badges">
-    <a href="https://postyourstartup.co/startup/overlord-ai?ref=badge" target="_blank">
-      <img src="https://postyourstartup.co/api/badge/overlord-ai?theme=dark" alt="Featured on PostYourStartup" width="212" height="55" />
-    </a>
-    <!-- PRODUCT HUNT BADGE: paste embed code from Product Hunt here -->
+  <div class="awards__intro">
+    <p class="awards__kicker">CSS Design Awards &middot; Dec 4, 2026</p>
+    <h1 class="awards__title">Award&#8209;winning <em>design</em></h1>
+    <p class="awards__lede">Overlord AI earned a CSS Design Awards Special Kudos, plus public awards for UI Design, UX Design and Innovation.</p>
+    <p class="awards__thanks">This is bleeding&#8209;edge, first&#8209;mover technology. You are part of pioneering something genuinely new here. Thank you for your support.</p>
+    <div class="awards__cta">
+      <a class="btn btn--inline" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">See the award <span class="arr">&rarr;</span></a>
+    </div>
   </div>
 
-  <!-- Also listed on: one <li> per directory; add new listings below -->
-  <section class="featured__also" aria-labelledby="also-listed">
-    <h2 id="also-listed">Also listed on</h2>
-    <ul>
-      <li><a href="https://www.producthunt.com/products/overlord-ai?launch=overlord-ai" target="_blank" rel="noopener">Product Hunt</a></li>
-    </ul>
-  </section>
+  <!-- Floating depth stack. Each card links to the CSSDA award page.
+       When the official CSSDA monograms arrive, put the SVG in assets/awards/ and replace
+       the card's text with <img class="award__mono" src="assets/awards/....svg" alt="..."> -->
+  <div class="stack" id="awardStack" aria-label="Overlord AI design awards">
+    <a class="award" data-slot="0" style="--bob:0s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards Special Kudos — Overlord AI">
+      <div class="award__float"><div class="award__face">
+        <span class="award__org">CSS Design Awards</span>
+        <span class="award__name">Special<br>Kudos</span>
+        <span class="award__meta"><span>Judges</span><span>Dec 4, 2026</span></span>
+      </div></div>
+    </a>
+    <a class="award" data-slot="1" style="--bob:-1.6s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, UI Design — Overlord AI">
+      <div class="award__float"><div class="award__face">
+        <span class="award__org">CSS Design Awards</span>
+        <span class="award__name">UI<br>Design</span>
+        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+      </div></div>
+    </a>
+    <a class="award" data-slot="2" style="--bob:-3.2s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, UX Design — Overlord AI">
+      <div class="award__float"><div class="award__face">
+        <span class="award__org">CSS Design Awards</span>
+        <span class="award__name">UX<br>Design</span>
+        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+      </div></div>
+    </a>
+    <a class="award" data-slot="3" style="--bob:-4.8s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, Innovation — Overlord AI">
+      <div class="award__float"><div class="award__face">
+        <span class="award__org">CSS Design Awards</span>
+        <span class="award__name">Inno&shy;vation</span>
+        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+      </div></div>
+    </a>
+  </div>
 
 </main>
 
@@ -1127,6 +1197,23 @@
     if (!reduced) requestAnimationFrame(draw);
   }
   requestAnimationFrame(draw);
+})();
+
+/* ---------- awards: cards rotate through the depth slots; pause while pointed at or focused ---------- */
+(() => {
+  const stack = document.getElementById('awardStack');
+  if (!stack || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cards = [...stack.querySelectorAll('.award')];
+  let paused = false;
+  const step = () => {
+    if (paused || document.hidden) return;
+    cards.forEach(c => { c.dataset.slot = String((+c.dataset.slot + cards.length - 1) % cards.length); });
+  };
+  setInterval(step, 3200);
+  stack.addEventListener('pointerenter', () => paused = true);
+  stack.addEventListener('pointerleave', () => paused = false);
+  stack.addEventListener('focusin', () => paused = true);
+  stack.addEventListener('focusout', () => paused = false);
 })();
 
 /* ---------- mockup: nothing leaves the page ---------- */
