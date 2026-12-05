@@ -870,7 +870,7 @@
   .stack{position:relative;height:min(68vh,620px);}
   @media (max-width:980px){ .stack{height:min(110vw,560px);} }
   .award{
-    position:absolute;left:50%;top:50%;width:clamp(220px,24vw,340px);aspect-ratio:4/5;
+    position:absolute;left:50%;top:50%;width:clamp(220px,24vw,340px);aspect-ratio:721/1019;
     display:block;text-decoration:none;color:#fff;
     transform:translate(-50%,-50%) translate(var(--x,0),var(--y,0)) scale(var(--s,1));
     filter:blur(var(--b,0px));opacity:var(--o,1);z-index:var(--z,1);
@@ -898,7 +898,10 @@
   .award__name{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,3.2vw,3rem);line-height:.92;}
   .award__meta{display:flex;justify-content:space-between;gap:.6rem;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.8);
     padding-top:.8rem;border-top:1px solid rgba(255,255,255,.18);}
-  .award__mono{display:block;width:100%;height:auto;}  /* official monogram, when supplied */
+  .award__badge{display:block;width:64%;height:auto;margin:0 auto;}
+  .award__face--cert{padding:0;}
+  .award__face--cert::after{display:none;}
+  .award__cert{display:block;width:100%;height:100%;object-fit:cover;}
   @media (max-width:980px){
     .awards{padding-left:1.25rem;padding-right:1.25rem;}
     .awards__title{font-size:clamp(2.6rem,11.5vw,6rem);}
@@ -1015,35 +1018,28 @@
   </div>
 
   <!-- Floating depth stack. Each card links to the CSSDA award page.
-       When the official CSSDA monograms arrive, put the SVG in assets/awards/ and replace
-       the card's text with <img class="award__mono" src="assets/awards/....svg" alt="..."> -->
+       Art: the official CSSDA Special Kudos badge and the three CSSDA certificates (assets/awards/). -->
   <div class="stack" id="awardStack" aria-label="Overlord AI design awards">
-    <a class="award" data-slot="0" style="--bob:0s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards Special Kudos — Overlord AI">
+    <a class="award" data-slot="0" style="--bob:0s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">
       <div class="award__float"><div class="award__face">
         <span class="award__org">CSS Design Awards</span>
-        <span class="award__name">Special<br>Kudos</span>
-        <span class="award__meta"><span>Judges</span><span>Dec 4, 2026</span></span>
+        <img class="award__badge" src="assets/awards/cssda-special-kudos-white.png" width="220" height="220" alt="CSS Design Awards Special Kudos — Overlord AI">
+        <span class="award__meta"><span>Special Kudos</span><span>Dec 4, 2026</span></span>
       </div></div>
     </a>
-    <a class="award" data-slot="1" style="--bob:-1.6s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, UI Design — Overlord AI">
-      <div class="award__float"><div class="award__face">
-        <span class="award__org">CSS Design Awards</span>
-        <span class="award__name">UI<br>Design</span>
-        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+    <a class="award" data-slot="1" style="--bob:-1.6s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">
+      <div class="award__float"><div class="award__face award__face--cert">
+        <img class="award__cert" src="assets/awards/cssda-ui-overlord-ai.webp" width="721" height="1019" loading="lazy" alt="CSS Design Awards UI Design certificate — Overlord AI">
       </div></div>
     </a>
-    <a class="award" data-slot="2" style="--bob:-3.2s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, UX Design — Overlord AI">
-      <div class="award__float"><div class="award__face">
-        <span class="award__org">CSS Design Awards</span>
-        <span class="award__name">UX<br>Design</span>
-        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+    <a class="award" data-slot="2" style="--bob:-3.2s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">
+      <div class="award__float"><div class="award__face award__face--cert">
+        <img class="award__cert" src="assets/awards/cssda-ux-overlord-ai.webp" width="721" height="1019" loading="lazy" alt="CSS Design Awards UX Design certificate — Overlord AI">
       </div></div>
     </a>
-    <a class="award" data-slot="3" style="--bob:-4.8s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener" aria-label="CSS Design Awards public award, Innovation — Overlord AI">
-      <div class="award__float"><div class="award__face">
-        <span class="award__org">CSS Design Awards</span>
-        <span class="award__name">Inno&shy;vation</span>
-        <span class="award__meta"><span>Public award</span><span>2026</span></span>
+    <a class="award" data-slot="3" style="--bob:-4.8s" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">
+      <div class="award__float"><div class="award__face award__face--cert">
+        <img class="award__cert" src="assets/awards/cssda-inn-overlord-ai.webp" width="721" height="1019" loading="lazy" alt="CSS Design Awards Innovation certificate — Overlord AI">
       </div></div>
     </a>
   </div>
