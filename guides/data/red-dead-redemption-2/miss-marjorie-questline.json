@@ -1,0 +1,64 @@
+{
+  "slug": "miss-marjorie-questline",
+  "game": "red-dead-redemption-2",
+  "game_title": "Red Dead Redemption 2",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1174180/",
+  "query": "miss marjorie questline in red dead redemption 2: who miss marjorie is and how overlord helps",
+  "title": "Red Dead Redemption 2: Miss Marjorie's Questline Explained",
+  "meta_desc": "Meet Miss Marjorie in Red Dead 2's Van Horn. Learn about her sideshow troupe questline and how Overlord AI can guide you through it without spoilers.",
+  "published_at": "2026-12-05",
+  "atlas": {
+    "app_id": "1174180",
+    "updated": "2026-11-16"
+  },
+  "intro": "In the world of Red Dead Redemption 2, you'll find all sorts of interesting characters, and Miss Marjorie is certainly one of them. She's a unique individual with a proposition for anyone willing to listen. You can track her down at the Old Light Saloon, located within the rough-and-tumble Van Horn Trading Post settlement.",
+  "intro_ref": [
+    "npc/miss_marjorie",
+    "rooms/van_horn_trading_post"
+  ],
+  "steps": [
+    {
+      "heading": "The Sideshow Troupe",
+      "text": "When you first speak with Miss Marjorie, she'll introduce you to her particular line of work. Her story revolves around her sideshow troupe and getting them back in business. This Stranger Quest, known as \"The Smell of the Grease Paint,\" involves helping her with the performers. The whole affair is a strange and memorable diversion from the main trail, and successfully navigating this storyline will ultimately reward you with cash proceeds for your efforts.",
+      "atlas_ref": [
+        "npc/miss_marjorie"
+      ]
+    },
+    {
+      "heading": "Exploring Van Horn Trading Post",
+      "text": "Miss Marjorie's starting point, the Van Horn Trading Post in New Hanover, is a noteworthy spot on its own. While you're in the area, you'll find it's more than just a place to start a quest. This harbor settlement also contains a Fence for offloading certain goods and is home to other characters like Josie Dawson and Horatio. Keen-eyed collectors can also discover a few items around town, including a High Hat and the Schooner and Jennie Willetts Cigarette Cards.",
+      "atlas_ref": [
+        "rooms/van_horn_trading_post",
+        "npc/van_horn_fence",
+        "npc/josie_dawson",
+        "npc/horatio",
+        "loot/high_hat",
+        "loot/schooner_cigarette_card",
+        "loot/jennie_willetts_cigarette_card"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI is your personal, live game guidebook for this adventure. As soon as you start a conversation with Miss Marjorie, Overlord recognizes her and activates its guidance. The AI keeps track of your current progress within her questline without you having to do a thing. When you get to the right place for the next part of the story, Overlord will tell you exactly what to do. To help you avoid accidentally locking yourself out of the quest, it also gives you a single heads-up about a critical moment before it happens. Most importantly, it will never spoil the story, only providing the information you need for the very next step.",
+      "atlas_ref": [
+        "npc/miss_marjorie"
+      ]
+    }
+  ],
+  "outro": "Meeting Miss Marjorie is the start of a truly unique journey that adds another layer of color to the world of Red Dead Redemption 2.",
+  "outro_ref": [
+    "npc/miss_marjorie"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-levelup-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-levelup-phone.jpg",
+    "alt": "Overlord AI: level up faster. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
