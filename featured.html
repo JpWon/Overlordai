@@ -855,17 +855,58 @@
   .site-footer__bottom a{color:var(--neutral-on-background-weak);text-decoration:none;transition:color .35s ease;}
   .site-footer__bottom a:hover{color:var(--accent);}
 
+  /* ================= Plasma-matrix reveal — copied from about.html ================= */
+  /* ---- plasma-matrix reveal (.mx): each letter falls in as a flickering plasma digit, then
+     locks into place while a plasma scan sweeps the line. The real letter keeps its width the
+     whole time (the digit is drawn over it), so nothing reflows. Script: "plasma-matrix reveal". */
+  :root{--plasma-a:#6d5cff;--plasma-b:#c86bff;--plasma-c:#4fd1ff;}
+  .mx{position:relative;overflow-x:clip;overflow-clip-margin:.4em;}  /* the scan never widens the page */
+  .mx .mx-word{display:inline-block;white-space:nowrap;}
+  .mx.mx-ready .mx-ch{display:inline-block;position:relative;opacity:0;transform:translateY(-.35em) scaleY(.4);}
+  .mx .mx-ch.on{opacity:1;transform:none;color:transparent;
+    transition:opacity .18s ease, transform .35s cubic-bezier(.22,1,.36,1);}
+  .mx .mx-ch.on::after{content:attr(data-g);position:absolute;inset:0;text-align:center;
+    color:var(--g, var(--plasma-a));text-shadow:0 0 .25em var(--g, var(--plasma-a)), 0 0 .6em rgba(109,92,255,.55);}
+  .mx .mx-ch.set{color:inherit;transition:color .45s ease, text-shadow .9s ease;
+    text-shadow:0 0 .35em rgba(109,92,255,.0);}
+  .mx .mx-ch.set::after{content:none;}
+  .mx .mx-ch.flash{text-shadow:0 0 .4em rgba(200,107,255,.85);}
+  .mx.mx-ready::before{content:'';position:absolute;top:-8%;bottom:-8%;left:0;width:22%;pointer-events:none;
+    background:linear-gradient(90deg,transparent,rgba(109,92,255,.0) 10%,rgba(109,92,255,.35) 45%,rgba(79,209,255,.45) 55%,rgba(200,107,255,.0) 90%,transparent);
+    filter:blur(14px);mix-blend-mode:screen;opacity:0;transform:translateX(-120%);}
+  .mx.mx-run::before{animation:mx-scan var(--mx-dur,1.6s) cubic-bezier(.45,0,.25,1) forwards;}
+  @keyframes mx-scan{0%{opacity:0;transform:translateX(-60%)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(480%)}}
+
+  /* softer plasma fade for paragraphs: a soft-edged plasma wipe left to right */
+  .mxf{opacity:0;filter:blur(5px);
+    -webkit-mask-image:linear-gradient(90deg,#000 0 40%,transparent 60% 100%);mask-image:linear-gradient(90deg,#000 0 40%,transparent 60% 100%);
+    -webkit-mask-size:260% 100%;mask-size:260% 100%;-webkit-mask-position:100% 0;mask-position:100% 0;}
+  .mxf.in{opacity:1;filter:none;-webkit-mask-position:0 0;mask-position:0 0;
+    transition:opacity .6s ease var(--d,0s), filter 1s ease var(--d,0s), -webkit-mask-position 1.4s cubic-bezier(.45,0,.25,1) var(--d,0s), mask-position 1.4s cubic-bezier(.45,0,.25,1) var(--d,0s);}
+  /* word-by-word stream (.mxw): words arrive one after another, ChatGPT-style, each born in a
+     plasma colour with a glow and a little blur, then cooling to the normal text colour */
+  .mxw.mxw-ready .mxw-w{display:inline-block;opacity:0;filter:blur(6px);transform:translateY(.3em);
+    color:var(--g, var(--plasma-a));text-shadow:0 0 .7em var(--g, var(--plasma-a));}
+  .mxw .mxw-w.on{opacity:1;filter:none;transform:none;color:inherit;text-shadow:0 0 0 transparent;
+    transition:opacity .45s ease, filter .6s ease, transform .55s cubic-bezier(.22,1,.36,1),
+               color 1.4s ease .25s, text-shadow 1.6s ease .1s;}
+  .mxf.mxf--slow.in{
+    transition:opacity 1.1s ease, filter 1.6s ease, -webkit-mask-position 2.2s cubic-bezier(.45,0,.25,1), mask-position 2.2s cubic-bezier(.45,0,.25,1);}
+
   /* ================= Awards: statement left, floating depth stack right ================= */
   .awards{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
     gap:4vw;align-items:center;max-width:1360px;margin:0 auto;min-height:calc(100vh - 73px);padding:8vh 2.5rem 10vh;}
   @media (max-width:980px){ .awards{grid-template-columns:1fr;min-height:0;padding-top:6vh;} }
   .awards__kicker{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
   .awards__title{margin-top:1.4rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
-    font-size:clamp(3.6rem,8vw,8.5rem);line-height:.86;letter-spacing:-.01em;}
+    font-size:clamp(3rem,6.4vw,8rem);line-height:.86;letter-spacing:-.01em;}  /* fits its column: the reveal clips overflow */
   .awards__title em{font-style:normal;color:var(--accent);}
   .awards__lede{margin-top:1.8rem;max-width:32rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5;}
   .awards__thanks{margin-top:1.1rem;max-width:32rem;font-size:.95rem;line-height:1.6;color:var(--neutral-on-background-weak);}
   .awards__cta{margin-top:2.4rem;}
+  .awards__source{margin-top:2rem;text-align:center;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
+  .awards__source a{color:inherit;text-decoration:none;border-bottom:1px solid var(--neutral-alpha-medium);padding-bottom:1px;transition:color .35s ease,border-color .35s ease;}
+  .awards__source a:hover{color:var(--neutral-on-background-strong);border-color:var(--accent);}
 
   .stack{position:relative;height:min(68vh,620px);}
   @media (max-width:980px){ .stack{height:min(110vw,560px);} }
@@ -1008,14 +1049,16 @@
 <main class="awards" id="featured">
 
   <div class="awards__intro">
-    <p class="awards__kicker">CSS Design Awards &middot; Dec 4, 2026</p>
-    <h1 class="awards__title">Award&#8209;winning <em>design</em></h1>
-    <p class="awards__lede">Overlord AI earned a CSS Design Awards Special Kudos, plus public awards for UI Design, UX Design and Innovation.</p>
-    <p class="awards__thanks">This is bleeding&#8209;edge, first&#8209;mover technology. You are part of pioneering something genuinely new here. Thank you for your support.</p>
-    <div class="awards__cta">
-      <a class="btn btn--inline" href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">See the award <span class="arr">&rarr;</span></a>
+    <p class="awards__kicker mxf" data-mx-seq="intro">CSS Design Awards &middot; Dec 4, 2026</p>
+    <h1 class="awards__title mx" data-mx-seq="intro">Award&#8209;winning <em>design</em></h1>
+    <p class="awards__lede mxf" data-mx-seq="intro">Overlord AI earned a CSS Design Awards Special Kudos, plus public awards for UI Design, UX Design and Innovation.</p>
+    <p class="awards__thanks mxf" data-mx-seq="intro">This is bleeding&#8209;edge, first&#8209;mover technology. You are part of pioneering something genuinely new here. Thank you for your support.</p>
+    <div class="awards__cta mxf" data-mx-seq="intro">
+      <a class="btn btn--inline" href="/reddit" target="_blank" rel="noopener">Join our community on Reddit <span class="arr">&rarr;</span></a>
     </div>
   </div>
+
+  <div class="awards__visual">
 
   <!-- Floating depth stack. Each card links to the CSSDA award page.
        Art: the official CSSDA Special Kudos badge and the three CSSDA certificates (assets/awards/). -->
@@ -1042,6 +1085,8 @@
         <img class="award__cert" src="assets/awards/cssda-inn-overlord-ai.webp" width="721" height="1019" loading="lazy" alt="CSS Design Awards Innovation certificate — Overlord AI">
       </div></div>
     </a>
+  </div>
+  <p class="awards__source">Source: <a href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">CSS Design Awards &mdash; Overlord AI</a></p>
   </div>
 
 </main>
@@ -1220,6 +1265,176 @@
   document.querySelectorAll('[data-mock-link]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); say(a.dataset.mockLink); }));
 })();
 
+</script>
+<script>
+/* ---------- plasma-matrix reveal (.mx headings, .mxf paragraphs) ---------- */
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fades = [...document.querySelectorAll('.mxf')];
+  const heads = [...document.querySelectorAll('.mx')];
+  if (reduced || !('IntersectionObserver' in window)){
+    fades.forEach(el => el.classList.add('in'));
+    return;
+  }
+  const GLYPHS = '0123456789#%&$+=<>/\\|*01';
+  const PLASMA = ['var(--plasma-a)', 'var(--plasma-b)', 'var(--plasma-c)'];
+  const pick = s => s[Math.floor(Math.random() * s.length)];
+
+  /* Wrap every visible character in its own span (spaces stay plain text so lines still wrap).
+     Screen readers get the whole phrase once, from aria-label. */
+  function split(el){
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    const chars = [];
+    const walk = node => {
+      for (const n of [...node.childNodes]){
+        if (n.nodeType === 3){
+          /* letters sit inside one unbreakable box per word, so a line never splits a word */
+          const frag = document.createDocumentFragment();
+          for (const part of n.textContent.split(/(\s+)/)){
+            if (!part) continue;
+            if (/^\s+$/.test(part)){ frag.append(part); continue; }
+            const word = document.createElement('span');
+            word.className = 'mx-word'; word.setAttribute('aria-hidden', 'true');
+            for (const c of part){
+              const s = document.createElement('span');
+              s.className = 'mx-ch'; s.textContent = c;
+              word.append(s); chars.push(s);
+            }
+            frag.append(word);
+          }
+          n.replaceWith(frag);
+        } else if (n.nodeType === 1){ walk(n); }
+      }
+    };
+    walk(el);
+    el.classList.add('mx-ready');
+    return chars;
+  }
+
+  function run(el, chars){
+    const n = chars.length;
+    const slow = +el.dataset.mxSlow || 1;                     // data-mx-slow="2.5" plays 2.5x slower
+    const step = Math.max(18, Math.min(55, 900 / n)) * slow;  // stagger between letters
+    const hold = 260 * slow;                                  // how long each letter flickers
+    const start = performance.now() + (+el.dataset.mxDelay || 0);
+    const total = (n - 1) * step + hold + 220;
+    el.style.setProperty('--mx-dur', (total / 1000).toFixed(2) + 's');
+    setTimeout(() => el.classList.add('mx-run'), +el.dataset.mxDelay || 0);
+    const plan = chars.map((c, i) => ({c, on: i * step + Math.random() * 60 * slow, set: i * step + hold + Math.random() * 180 * slow, last: 0}));
+    el.dispatchEvent(new Event('mxstart', {bubbles: true}));
+    setTimeout(() => el.dispatchEvent(new Event('mxdone', {bubbles: true})), (+el.dataset.mxDelay || 0) + total);
+    const tick = now => {
+      const t = now - start;
+      let busy = false;
+      for (const p of plan){
+        if (p.done) continue;
+        busy = true;
+        if (t < p.on) continue;
+        if (!p.c.classList.contains('on')) p.c.classList.add('on');
+        if (t >= p.set){
+          p.c.classList.add('set', 'flash'); p.done = true;
+          setTimeout(() => p.c.classList.remove('flash'), 160);
+        } else if (now - p.last > 55){
+          p.c.dataset.g = pick(GLYPHS); p.c.style.setProperty('--g', pick(PLASMA)); p.last = now;
+        }
+      }
+      if (busy) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    return (+el.dataset.mxDelay || 0) + total;                // ms until the last letter locks
+  }
+
+  const prepared = new Map(heads.map(el => [el, split(el)]));
+
+  /* Word-by-word stream: one word every ~110 ms (data-mxw-ms to change), each born in a plasma
+     colour that cools to the text colour. */
+  function splitWords(el){
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    const words = [];
+    const walk = node => {
+      for (const n of [...node.childNodes]){
+        if (n.nodeType === 3){
+          const frag = document.createDocumentFragment();
+          for (const part of n.textContent.split(/(\s+)/)){
+            if (!part) continue;
+            if (/^\s+$/.test(part)){ frag.append(part); continue; }
+            const s = document.createElement('span');
+            s.className = 'mxw-w'; s.textContent = part; s.setAttribute('aria-hidden', 'true');
+            s.style.setProperty('--g', pick(PLASMA));
+            frag.append(s); words.push(s);
+          }
+          n.replaceWith(frag);
+        } else if (n.nodeType === 1){ walk(n); }
+      }
+    };
+    walk(el);
+    el.classList.add('mxw-ready');
+    return words;
+  }
+  function stream(el, words){
+    const per = +el.dataset.mxwMs || 110;
+    words.forEach((w, i) => setTimeout(() => w.classList.add('on'), i * per + Math.random() * per * .4));
+    return words.length * per + 1400;
+  }
+  const wordEls = [...document.querySelectorAll('.mxw')];
+  const streams = new Map(wordEls.map(el => [el, splitWords(el)]));
+
+  /* Play one element; returns roughly how long it takes (ms). */
+  const play = el => {
+    if (streams.has(el)) return stream(el, streams.get(el));
+    if (prepared.has(el)) return run(el, prepared.get(el));
+    el.classList.add('in');
+    return el.classList.contains('mxf--slow') ? (el.closest('.plainsec') ? 1500 : 2200) : 1400;
+  };
+
+  /* data-mx-seq groups play in reading order once their first element is in view: each one
+     starts when the one before is most of the way done, so the eye is led line by line. */
+  const seqs = new Map();
+  [...heads, ...fades].filter(el => el.dataset.mxSeq)
+    .sort((a, b) => a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)
+    .forEach(el => { const k = el.dataset.mxSeq; seqs.has(k) ? seqs.get(k).push(el) : seqs.set(k, [el]); });
+  /* Someone who scrolls ahead never waits on lines they've already scrolled past: those play
+     quickly (catch-up). Lines still on screen keep the slow pace, even on a tall screen that
+     shows the whole sequence at once. */
+  const state = new Map();                                   // seq element -> its list
+  const runs = new Map();                                    // list -> {i, timer, next}
+  seqs.forEach(list => list.forEach(el => state.set(el, list)));
+  const scrolledPast = el => el.getBoundingClientRect().bottom < 80;
+  const playSeq = list => {
+    let r = runs.get(list);
+    if (r){                                                  // already playing: catch up if behind
+      if (r.i > 0 && r.i < list.length && scrolledPast(list[r.i])){ clearTimeout(r.timer); r.next(); }
+      return;
+    }
+    r = {i: 0, timer: 0};
+    r.next = () => {
+      if (r.i >= list.length) return;
+      const el = list[r.i++];
+      const ms = play(el);
+      const upcoming = list[r.i];
+      const pace = upcoming && scrolledPast(upcoming) ? .12 : (prepared.has(el) ? .8 : .55);
+      r.timer = setTimeout(r.next, ms * pace);
+    };
+    runs.set(list, r);
+    r.next();
+  };
+
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries){
+      if (!e.isIntersecting) continue;
+      if (e.intersectionRatio < (+e.target.dataset.mxAt || .6)) continue;   // section 2 starts at .25 (was .6)
+      io.unobserve(e.target);
+      const list = state.get(e.target);
+      if (list) playSeq(list);
+      else play(e.target);
+    }
+  }, {threshold:[.25,.6], rootMargin:'0px 0px -8% 0px'});
+  /* Each heading and paragraph is watched on its own (they're small), never a whole section:
+     #intro is far taller than the screen, so a threshold on it could never fire. */
+  heads.forEach(el => io.observe(el));
+  fades.forEach(el => io.observe(el));
+  wordEls.forEach(el => io.observe(el));
+})();
 </script>
   <script src="/assets/signoff-reveal.js" defer></script>
 <script src="/assets/funnel-config.js"></script>
