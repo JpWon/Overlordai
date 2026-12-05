@@ -997,7 +997,8 @@
   .lb-media.is-on{display:block;}
   .card__embed{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;
     pointer-events:none;background:transparent;}   /* transparent so the carousel's own gradient shows through; a panel that wants its own ground paints it itself */
-  .lightbox__cap{position:absolute;left:1.4rem;bottom:1.2rem;color:#fff;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;}
+  .lightbox__cap{position:absolute;left:1.4rem;bottom:1.2rem;color:#fff;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;transition:opacity .6s ease;}
+  .lightbox__cap.is-hidden{opacity:0;pointer-events:none;}   /* JP 2026-12-04: a playing video's own captions sit at the bottom; the pane caption steps aside */
   .lightbox__close{
     position:absolute;top:1.6rem;right:2rem;width:44px;height:44px;border-radius:50%;
     border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:1.2rem;cursor:pointer;
@@ -2564,7 +2565,15 @@
   const lb = document.getElementById('lightbox'), frame = document.getElementById('lbFrame'), cap = document.getElementById('lbCap');
   const lbVid = document.getElementById('lbVideo'), lbImg = document.getElementById('lbImg'),
         lbEmb = document.getElementById('lbEmbed');
+  /* The pane caption shows for the first 3 s of playback, then fades so it never covers the
+     video's own captions; it comes back whenever the video is paused or ends (JP 2026-12-04). */
+  let capTimer = 0;
+  const showCap = () => { clearTimeout(capTimer); cap.classList.remove('is-hidden'); };
+  lbVid.addEventListener('playing', () => { clearTimeout(capTimer); capTimer = setTimeout(() => cap.classList.add('is-hidden'), 3000); });
+  lbVid.addEventListener('pause', showCap);
+  lbVid.addEventListener('ended', showCap);
   function clearMedia(){                                    // stop playback and drop the bytes
+    showCap();
     lbVid.pause(); lbVid.removeAttribute('src'); lbVid.removeAttribute('poster'); lbVid.removeAttribute('aria-label'); lbVid.load();
     lbVid.classList.remove('is-on');
     lbImg.classList.remove('is-on'); lbImg.removeAttribute('src');
