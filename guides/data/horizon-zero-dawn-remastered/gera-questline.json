@@ -1,0 +1,64 @@
+{
+  "slug": "gera-questline",
+  "game": "horizon-zero-dawn-remastered",
+  "game_title": "Horizon Zero Dawn Remastered",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/2561580/",
+  "query": "gera questline in horizon zero dawn remastered: who gera is and how overlord helps",
+  "title": "Gera's Questline in Horizon Zero Dawn Remastered",
+  "meta_desc": "Meet Gera in Horizon Zero Dawn at Hunter's Gathering. Learn about her 'To Old Acquaintance' errand and how Overlord AI can guide you through it.",
+  "published_at": "2026-12-06",
+  "atlas": {
+    "app_id": "2561580",
+    "updated": "2026-10-28"
+  },
+  "intro": "Along the border of the Sacred Lands, you can find a small camp called Hunter's Gathering. This optional stopover point is home to a few interesting characters, but one who stands out is Gera, an Oseram who runs an ale tent. She offers a friendly welcome to travelers passing through on their way between places like Mother's Crown and Daytower.",
+  "intro_ref": [
+    "npc/gera",
+    "rooms/hunter_s_gathering"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Gera?",
+      "text": "Gera is an Oseram woman you'll first meet in the Hunter's Gathering encampment, where she operates her own ale tent. Approaching her is a pleasant experience, as she'll offer Aloy a drink and some conversation. This interaction kicks off her personal errand, a questline called 'To Old Acquaintance.' The story revolves around her past and requires you to help her by acquiring a particular machine part called Scrappersap. While Gera is the central figure, you'll also find other characters like Lubavad and Dral nearby in the same camp, adding to the life of this small outpost.",
+      "atlas_ref": [
+        "npc/gera",
+        "npc/lubavad",
+        "npc/dral"
+      ]
+    },
+    {
+      "heading": "The 'To Old Acquaintance' Errand",
+      "text": "Gera's request sends you on a mission to find Scrappersap. This component is key to her story, which is fittingly titled 'To Old Acquaintance.' The journey is contained within the Hunter's Gathering area, which also hosts a merchant where you can trade. As you explore this part of the Sacred Lands Border, you might also come across other useful items, such as a map for Metal Flowers or some Explosive Arrows, making a visit to this camp worthwhile even beyond helping Gera with her personal business.",
+      "atlas_ref": [
+        "npc/gera",
+        "loot/scrappersap",
+        "npc/hunter_s_gathering_merchant",
+        "loot/metal_flowers_map",
+        "loot/explosive_arrows"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as a live guidebook right alongside you as you play. When you meet Gera and start talking to her, the AI recognizes who she is and where you are in her story. It keeps track of your progress in the 'To Old Acquaintance' errand without you having to dig through menus. When it's time to move forward, Overlord will tell you the next step as soon as you reach the right location or moment. It also gives you one helpful heads-up if you're about to do something that could lock you out of the questline. Best of all, it never spoils what's coming, only revealing what you need to know for the immediate next step, letting you enjoy the story as it unfolds.",
+      "atlas_ref": [
+        "npc/gera"
+      ]
+    }
+  ],
+  "outro": "Meeting Gera provides a nice bit of world-building and a self-contained story that adds more character to the world of Horizon Zero Dawn.",
+  "outro_ref": [
+    "npc/gera"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
