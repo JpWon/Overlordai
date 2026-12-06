@@ -1,0 +1,56 @@
+{
+  "slug": "the-torturer-questline",
+  "game": "the-elder-scrolls-v-skyrim-special-edition",
+  "game_title": "The Elder Scrolls V: Skyrim Special Edition",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/489830/",
+  "query": "the torturer questline in the elder scrolls v: skyrim special edition: who the torturer is and how overlord helps",
+  "title": "The Torturer in Skyrim: An Early Encounter in Helgen",
+  "meta_desc": "Learn about The Torturer in Skyrim. Find out who this Helgen Keep character is, what his story involves, and how Overlord AI helps you.",
+  "published_at": "2026-12-06",
+  "atlas": {
+    "app_id": "489830",
+    "updated": "2026-10-20"
+  },
+  "intro": "In the chaotic opening moments of Skyrim, as you flee the destruction of Helgen, you'll pass through the dungeons of Helgen Keep. This dark, foreboding place is home to a few memorable characters who play a small but distinct role in your escape. One of the first individuals you can meet is the Imperial Torturer, a grim figure found in his place of work.",
+  "intro_ref": [
+    "npc/the_torturer",
+    "rooms/helgen_keep"
+  ],
+  "steps": [
+    {
+      "heading": "An Unforgettable Introduction",
+      "text": "You first encounter The Torturer and his assistant deep within Helgen Keep during the initial Unbound quest. He is found in a dedicated torture chamber, a room that sets a stark tone for the world you're about to explore. This interaction isn't a lengthy quest but a brief, situational story moment. The encounter focuses on the immediate aftermath of the dragon attack and your desperate bid for freedom. It presents an opportunity to acquire some basic starting equipment, such as a lockpick and an iron dagger, which can be useful as you make your way out of the keep. The chamber also contains other items that can help a fledgling adventurer, including a key, a novice spell tome, and some starting robes.",
+      "atlas_ref": [
+        "npc/the_torturer",
+        "npc/torturer_s_assistant",
+        "npc/gunjar",
+        "loot/helgen_keep_key",
+        "loot/spell_tome_sparks",
+        "loot/novice_robes_of_destruction"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live game guide for encounters like this one. As soon as you interact with The Torturer, Overlord recognizes him and knows exactly where you are in this story beat. It keeps track of your progress and, when you reach the right place for the next part of any questline, it provides you with the next step. If a choice or action you are about to take could close off this quest or any other, Overlord will give you one clear heads-up before it happens. It's designed to help you see everything the game has to offer without ever spoiling anything beyond what you need to know right now.",
+      "atlas_ref": [
+        "npc/the_torturer"
+      ]
+    }
+  ],
+  "outro": "While a minor character in the grand scheme of Skyrim, The Torturer provides a memorable scene right at the start of your journey.",
+  "outro_ref": [
+    "npc/the_torturer"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
