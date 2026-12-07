@@ -1,0 +1,57 @@
+{
+  "slug": "how-to-beat-cleanrot-knight",
+  "game": "elden-ring",
+  "game_title": "Elden Ring",
+  "game_page": "/eldenring.html",
+  "store_url": "https://store.steampowered.com/app/1245620/",
+  "query": "how to beat cleanrot knight in elden ring",
+  "title": "How to Beat the Cleanrot Knight in Elden Ring",
+  "meta_desc": "A guide on how to beat the Cleanrot Knight boss, focusing on managing the poisonous environment and avoiding its dangerous Scarlet Rot grab attack.",
+  "published_at": "2026-12-07",
+  "atlas": {
+    "app_id": "1245620",
+    "updated": "2026-11-02"
+  },
+  "intro": "The Cleanrot Knight is a formidable boss and enemy you might encounter. This particular fight takes place in a challenging arena, and the knight possesses a very dangerous signature attack. Success in this encounter often comes down to managing the environment and recognizing the knight's most powerful move, which can be especially critical for players who find this boss early in their journey. This guide will cover the key strategies for handling the room and the knight's attacks.",
+  "intro_ref": [
+    "boss/cleanrot_knight"
+  ],
+  "steps": [
+    {
+      "heading": "Navigating the Poisonous Room",
+      "text": "The battle against the Cleanrot Knight is set in a room that is almost entirely filled with poisonous water. Rather than fighting while standing in the hazardous liquid, it's a good idea to reposition as soon as the fight begins. Upon entering, you can find a small, safe island located just to the left of the boss. This area, situated from the middle-left to the far-left part of the room, provides a solid patch of ground to fight on. Moving to this island quickly can help you avoid the constant threat of the poison while you focus on the knight's attacks.",
+      "atlas_ref": [
+        "boss/cleanrot_knight"
+      ]
+    },
+    {
+      "heading": "The Scarlet Rot Grab Attack",
+      "text": "This version of the Cleanrot Knight uses a spear and has a specific move that is critical to avoid. The knight can perform a charging grab attack that inflicts Scarlet Rot. This is a particularly nasty status effect, so dodging this move is a top priority. You can tell this attack is coming when the knight's spear begins to glow with a bright light. Recognizing this visual cue is the first step to successfully evading the charge. Since this fight can occur early in the game, getting hit by this attack can be especially punishing, making it the most important one to learn to avoid.",
+      "atlas_ref": [
+        "boss/cleanrot_knight"
+      ]
+    },
+    {
+      "heading": "Dodging the Grab",
+      "text": "Once you see the spear start to glow, you need to react quickly to evade the incoming grab. The most straightforward and effective way to accomplish this is to roll diagonally forward. The goal of this dodge is to get past the knight and end up on its other side. By rolling through the attack this way, you can safely reposition behind the boss. This not only keeps you safe from the grab and the associated Scarlet Rot, but it can also create an opening for a counterattack while the knight recovers from its lunge. Mastering this defensive maneuver is key to winning the fight.",
+      "atlas_ref": [
+        "boss/cleanrot_knight"
+      ]
+    }
+  ],
+  "outro": "By moving to a safe spot in the arena and learning the tell for the knight's grab, you can overcome this challenging foe.",
+  "outro_ref": [
+    "boss/cleanrot_knight"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-hud-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-hud-phone.jpg",
+    "alt": "Overlord AI: the answer, at a glance. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
