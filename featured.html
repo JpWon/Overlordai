@@ -895,28 +895,28 @@
 
   /* ================= Awards: statement left, floating depth stack right ================= */
   .awards{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-    gap:4vw;align-items:center;max-width:1360px;margin:0 auto;min-height:calc(100vh - 73px);padding:8vh 2.5rem 10vh;}
-  @media (max-width:980px){ .awards{grid-template-columns:1fr;min-height:0;padding-top:6vh;} }
+    gap:4vw;align-items:center;max-width:1360px;margin:0 auto;min-height:calc(100vh - 73px);padding:clamp(1.8rem,3.5vh,2.8rem) 2.5rem clamp(1.8rem,3.5vh,2.8rem);}
+  @media (max-width:980px){ .awards{grid-template-columns:1fr;min-height:0;padding-top:3vh;padding-bottom:5vh;} }
   .awards__kicker{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
-  .awards__title{margin-top:1.4rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
-    font-size:clamp(3rem,6.4vw,8rem);line-height:.86;letter-spacing:-.01em;}  /* fits its column: the reveal clips overflow */
+  .awards__title{margin-top:1rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
+    font-size:clamp(2.8rem,5.2vw,5.8rem);line-height:.88;letter-spacing:-.01em;}  /* fits its column: the reveal clips overflow */
   /* the headline may run past its column and lap over the cards: lift the text above the stack,
      and let it overflow (the reveal's clip would otherwise cut the last letters) */
   .awards__intro{position:relative;z-index:2;}
   .stack{z-index:1;}
   .awards__title.mx{overflow:visible;}
   .awards__title em{font-style:normal;color:var(--accent);}
-  .awards__lede{margin-top:1.8rem;max-width:32rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5;}
-  .awards__thanks{margin-top:1.1rem;max-width:32rem;font-size:.95rem;line-height:1.6;color:var(--neutral-on-background-weak);}
-  .awards__cta{margin-top:2.4rem;}
-  .awards__source{margin-top:clamp(4rem,9vh,7rem);text-align:left;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
+  .awards__lede{margin-top:1.2rem;max-width:31rem;font-size:clamp(1rem,1.35vw,1.18rem);line-height:1.45;}
+  .awards__thanks{margin-top:.85rem;max-width:31rem;font-size:.9rem;line-height:1.5;color:var(--neutral-on-background-weak);}
+  .awards__cta{margin-top:1.8rem;}
+  .awards__source{margin-top:clamp(2rem,4vh,3.5rem);text-align:left;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
   .awards__source a{color:inherit;text-decoration:none;border-bottom:1px solid var(--neutral-alpha-medium);padding-bottom:1px;transition:color .35s ease,border-color .35s ease;}
   .awards__source a:hover{color:var(--neutral-on-background-strong);border-color:var(--accent);}
 
-  .stack{position:relative;height:min(68vh,620px);}
-  @media (max-width:980px){ .stack{height:min(110vw,560px);} }
+  .stack{position:relative;height:min(58vh,520px);}
+  @media (max-width:980px){ .stack{height:min(95vw,480px);} }
   .award{
-    position:absolute;left:50%;top:50%;width:clamp(220px,24vw,340px);aspect-ratio:721/1019;
+    position:absolute;left:50%;top:50%;width:clamp(190px,19vw,285px);aspect-ratio:721/1019;
     display:block;text-decoration:none;color:#fff;
     transform:translate(-50%,-50%) translate(var(--x,0),var(--y,0)) scale(var(--s,1));
     filter:blur(var(--b,0px));opacity:var(--o,1);z-index:var(--z,1);
@@ -951,9 +951,9 @@
   .award__cert{display:block;width:100%;height:100%;object-fit:cover;}
   @media (max-width:980px){
     .awards{padding-left:1.25rem;padding-right:1.25rem;}
-    .awards__title{font-size:clamp(2.6rem,11.5vw,6rem);}
-    .awards__source{margin-top:2.4rem;}
-    .award{width:min(62vw,300px);}
+    .awards__title{font-size:clamp(2.4rem,10.5vw,5rem);}
+    .awards__source{margin-top:1.8rem;}
+    .award{width:min(56vw,260px);}
     .award[data-slot="1"]{--x:52%;--y:-36%;}
     .award[data-slot="2"]{--x:-56%;--y:28%;}
     .award[data-slot="3"]{--x:44%;--y:44%;}
