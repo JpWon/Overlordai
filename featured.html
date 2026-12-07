@@ -909,7 +909,7 @@
   .awards__lede{margin-top:1.8rem;max-width:32rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5;}
   .awards__thanks{margin-top:1.1rem;max-width:32rem;font-size:.95rem;line-height:1.6;color:var(--neutral-on-background-weak);}
   .awards__cta{margin-top:2.4rem;}
-  .awards__source{margin-top:2rem;text-align:center;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
+  .awards__source{margin-top:clamp(4rem,9vh,7rem);text-align:left;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
   .awards__source a{color:inherit;text-decoration:none;border-bottom:1px solid var(--neutral-alpha-medium);padding-bottom:1px;transition:color .35s ease,border-color .35s ease;}
   .awards__source a:hover{color:var(--neutral-on-background-strong);border-color:var(--accent);}
 
@@ -952,6 +952,7 @@
   @media (max-width:980px){
     .awards{padding-left:1.25rem;padding-right:1.25rem;}
     .awards__title{font-size:clamp(2.6rem,11.5vw,6rem);}
+    .awards__source{margin-top:2.4rem;}
     .award{width:min(62vw,300px);}
     .award[data-slot="1"]{--x:52%;--y:-36%;}
     .award[data-slot="2"]{--x:-56%;--y:28%;}
@@ -1063,6 +1064,7 @@
     <div class="awards__cta mxf" data-mx-seq="intro">
       <a class="btn btn--inline" href="/reddit" target="_blank" rel="noopener">Join our community on Reddit <span class="arr">&rarr;</span></a>
     </div>
+    <p class="awards__source mxf" data-mx-seq="intro">Sources: <a href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">CSS Design Awards &mdash; Overlord AI</a> &middot; <a href="https://www.csswinner.com/details/overlord-ai-a-live-game-guidebook/19591" target="_blank" rel="noopener">CSS Winner STAR &mdash; Overlord AI</a></p>
   </div>
 
   <div class="awards__visual">
@@ -1098,7 +1100,6 @@
       </div></div>
     </a>
   </div>
-  <p class="awards__source">Sources: <a href="https://www.cssdesignawards.com/sites/overlord-ai/50886" target="_blank" rel="noopener">CSS Design Awards &mdash; Overlord AI</a> &middot; <a href="https://www.csswinner.com/details/overlord-ai-a-live-game-guidebook/19591" target="_blank" rel="noopener">CSS Winner STAR &mdash; Overlord AI</a></p>
   </div>
 
 </main>
