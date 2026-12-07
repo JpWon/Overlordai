@@ -388,32 +388,32 @@
   @keyframes pane-in{from{opacity:0;transform:translateY(14px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
 
   /* ================= dashboard — the account page behind the login ================= */
-  .dash{position:relative;z-index:2;max-width:1360px;margin:0 auto;padding:8vh 2.5rem 10vh;
-    display:flex;flex-direction:column;gap:3rem;}
+  .dash{position:relative;z-index:2;max-width:1360px;margin:0 auto;padding:clamp(1.8rem,3.5vh,2.8rem) 2.5rem clamp(2rem,4vh,3.5rem);
+    display:flex;flex-direction:column;gap:clamp(1.4rem,2.4vh,2rem);}
   .dash > *{opacity:0;transform:translateY(24px);animation:rise 1.2s cubic-bezier(0.19,1,0.22,1) forwards;}
   .dash > *:nth-child(2){animation-delay:.15s;}
   @media (prefers-reduced-motion: reduce){ .dash > *{animation:none;opacity:1;transform:none;} }
-  @media (max-width:560px){ .dash{padding:6vh 1.25rem 8vh;} }
+  @media (max-width:560px){ .dash{padding:3vh 1.25rem 5vh;} }
 
-  .dash__head{display:flex;justify-content:space-between;align-items:center;gap:2.5rem;flex-wrap:wrap;}
+  .dash__head{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;}
   .dash__head-content{flex:1;min-width:min(100%, 520px);}
   .dash__head .mono{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
-  .dash__head h1{margin-top:1.4rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
-    font-size:clamp(2.8rem,7vw,6.5rem);line-height:.9;letter-spacing:-.01em;}
+  .dash__head h1{margin-top:.8rem;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
+    font-size:clamp(2.4rem,4.5vw,4.8rem);line-height:.9;letter-spacing:-.01em;}
   .dash__head h1 em{font-style:normal;color:var(--accent);}
-  .dash__head p{margin-top:1.4rem;max-width:40rem;line-height:1.6;color:var(--neutral-on-background-weak);}
+  .dash__head p{margin-top:.8rem;max-width:40rem;font-size:.88rem;line-height:1.5;color:var(--neutral-on-background-weak);}
 
   /* Smart OS Download Widget — centered midway in top-right */
-  .dash__head-action{display:flex;flex-direction:column;align-items:stretch;gap:.6rem;padding:1.35rem 1.6rem;
+  .dash__head-action{display:flex;flex-direction:column;align-items:stretch;gap:.45rem;padding:1rem 1.25rem;
     border:1px solid var(--neutral-alpha-medium);border-radius:6px;background:var(--neutral-alpha-weak);
-    min-width:320px;max-width:390px;align-self:center;margin-top:1rem;}
+    min-width:280px;max-width:340px;align-self:center;margin-top:0;}
   @media (max-width:980px){ .dash__head-action{width:100%;max-width:100%;margin-top:0;} }
   .btn--smart-dl{
-    padding:.95rem 1.35rem;font-size:.74rem;letter-spacing:.2em;
+    padding:.75rem 1.15rem;font-size:.68rem;letter-spacing:.2em;
     box-shadow:0 4px 20px rgba(0,0,0,.08);
   }
-  .dl-meta{font-size:.62rem;font-family:'Space Mono',monospace;color:var(--neutral-on-background-weak);letter-spacing:.04em;text-align:center;}
-  .dl-alt{font-size:.68rem;color:var(--neutral-on-background-weak);text-align:center;margin-top:.1rem;}
+  .dl-meta{font-size:.6rem;font-family:'Space Mono',monospace;color:var(--neutral-on-background-weak);letter-spacing:.04em;text-align:center;}
+  .dl-alt{font-size:.64rem;color:var(--neutral-on-background-weak);text-align:center;margin-top:.1rem;}
   /* §7.9.13: a new claimer sees the download first (it leads the header, also on phones) and the next step */
   .dash--claimer .dash__head-action{order:-1;}
   @media (min-width:981px){ .dash--claimer .dash__head{flex-direction:row-reverse;} .dash--claimer .dash__head-action{order:0;} }
@@ -463,38 +463,38 @@
 
   /* the account console: one glass panel, one pane at a time */
   .dash-console{position:relative;}
-  .panel{display:none;padding:2rem 1.6rem 1.4rem;}
+  .panel{display:none;padding:1.4rem 1.4rem 1.2rem;}
   .panel.on{display:block;animation:pane-in .8s cubic-bezier(0.19,1,0.22,1);}
   .panel h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
-    font-size:clamp(1.7rem,2.8vw,2.5rem);line-height:1;letter-spacing:-.005em;}
-  .panel .sub{margin-top:.6rem;font-size:.84rem;line-height:1.55;color:var(--neutral-on-background-weak);max-width:44rem;}
-  @media (max-width:560px){ .panel{padding:1.6rem 1.2rem 1.2rem;} }
+    font-size:clamp(1.4rem,2.2vw,2rem);line-height:1;letter-spacing:-.005em;}
+  .panel .sub{margin-top:.45rem;font-size:.8rem;line-height:1.5;color:var(--neutral-on-background-weak);max-width:44rem;}
+  @media (max-width:560px){ .panel{padding:1.2rem 1rem 1rem;} }
   @media (prefers-reduced-motion: reduce){ .panel.on{animation:none;} }
 
-  .sect{margin-top:2.4rem;}
+  .sect{margin-top:1.6rem;}
   .sect__head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
-    padding-bottom:.9rem;border-bottom:1px solid var(--neutral-alpha-weak);}
+    padding-bottom:.65rem;border-bottom:1px solid var(--neutral-alpha-weak);}
   .sect__head .mono{font-size:.57rem;letter-spacing:.2em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
   .sect__head a{color:var(--neutral-on-background-strong);font-size:.57rem;letter-spacing:.2em;text-transform:uppercase;
     text-decoration:none;border-bottom:1px solid var(--neutral-alpha-medium);padding-bottom:2px;transition:border-color .35s ease;}
   .sect__head a:hover{border-bottom-color:var(--neutral-on-background-strong);}
 
-  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1.8rem;}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;margin-top:1.2rem;}
   @media (max-width:780px){ .stats{grid-template-columns:repeat(2,minmax(0,1fr));} }
-  .stat{padding:1rem 1.05rem;border:1px solid var(--neutral-alpha-weak);border-radius:4px;min-width:0;}
-  .stat__k{display:block;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
-  .stat__v{display:block;margin-top:.65rem;font-family:'Anton',sans-serif;font-weight:400;
-    font-size:clamp(1.35rem,2.2vw,2rem);line-height:1.05;text-transform:uppercase;overflow-wrap:break-word;}
+  .stat{padding:.75rem .85rem;border:1px solid var(--neutral-alpha-weak);border-radius:4px;min-width:0;}
+  .stat__k{display:block;font-size:.54rem;letter-spacing:.18em;text-transform:uppercase;color:var(--neutral-on-background-weak);}
+  .stat__v{display:block;margin-top:.45rem;font-family:'Anton',sans-serif;font-weight:400;
+    font-size:clamp(1.2rem,1.8vw,1.65rem);line-height:1.05;text-transform:uppercase;overflow-wrap:break-word;}
   /* the plan's name is a word, not a number: one size down so "Subscription" / "Free 30 minutes" never split */
-  #tilePlan{font-size:clamp(1.1rem,1.6vw,1.55rem);}
+  #tilePlan{font-size:clamp(1rem,1.4vw,1.35rem);}
   .stat__v em{font-style:normal;color:var(--accent);}
-  .stat__sub{display:block;margin-top:.55rem;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;
+  .stat__sub{display:block;margin-top:.4rem;font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;
     color:var(--neutral-on-background-weak);}
 
   /* rows — stay one block on a phone instead of a table that can widen the page */
   .rowlist{display:flex;flex-direction:column;}
-  .krow{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) auto;gap:.9rem 1.4rem;align-items:center;
-    padding:1.1rem 0;}
+  .krow{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) auto;gap:.75rem 1.2rem;align-items:center;
+    padding:.8rem 0;}
   .krow + .krow{border-top:1px solid var(--neutral-alpha-weak);}
   .krow__main b{display:block;font-weight:500;font-size:.9rem;letter-spacing:.05em;word-break:break-word;}
   .krow__sub{display:block;margin-top:.4rem;font-size:.57rem;letter-spacing:.16em;text-transform:uppercase;
