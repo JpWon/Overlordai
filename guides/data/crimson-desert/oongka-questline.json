@@ -1,0 +1,58 @@
+{
+  "slug": "oongka-questline",
+  "game": "crimson-desert",
+  "game_title": "Crimson Desert",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/3321460/",
+  "query": "oongka questline in crimson desert: who oongka is and how overlord helps",
+  "title": "Oongka Questline in Crimson Desert",
+  "meta_desc": "Learn about Oongka in Crimson Desert. Find out where to meet this potential companion, what their story entails, and how Overlord AI can guide you.",
+  "published_at": "2026-12-09",
+  "atlas": {
+    "app_id": "3321460",
+    "updated": "2026-11-09"
+  },
+  "intro": "Crimson Desert is filled with interesting characters, and some of them can even join you on your journey. Oongka is one such individual, a potential companion whose story you can uncover in the world. Meeting them marks the beginning of an adventure that could add a valuable ally to your side.",
+  "intro_ref": [
+    "npc/oongka"
+  ],
+  "steps": [
+    {
+      "heading": "Meeting Oongka in the Halls of Pailune",
+      "text": "Your path will lead you to Oongka within the Halls of Pailune, a location in the Pailune region. Gaining access to this area requires you to have progressed the main story into Chapter 6. The closest checkpoint is the Pailune Central Plaza, making it a key hub for anyone looking to explore this part of the world.",
+      "atlas_ref": [
+        "npc/oongka",
+        "rooms/halls_of_pailune"
+      ]
+    },
+    {
+      "heading": "The Path to a New Companion",
+      "text": "Oongka's story is centered on the opportunity to recruit them as a companion. This storyline involves a conflict with another character named Ludvig, who must be defeated inside the Halls of Pailune. The events that follow this confrontation also include a journey to a riverside location for another quest, which is all part of earning Oongka's allegiance and having them join you.",
+      "atlas_ref": [
+        "npc/oongka"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI is your live game guidebook for Oongka's quest. As soon as you start a conversation, the app recognizes Oongka and pulls up your current status in their story. Overlord keeps track of your progress, so you're never lost. When you arrive at a new location or trigger the next part of the quest, it tells you exactly what to do next without spoiling anything further down the line. It also provides a single, crucial heads-up if you're about to make a decision that could lock you out of the questline permanently. With Overlord, you get clear guidance for the next step, letting you enjoy the story as it unfolds.",
+      "atlas_ref": [
+        "npc/oongka"
+      ]
+    }
+  ],
+  "outro": "Following Oongka's storyline is a great way to experience more of the world and potentially gain a new ally for your adventures through Crimson Desert.",
+  "outro_ref": [
+    "npc/oongka"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
