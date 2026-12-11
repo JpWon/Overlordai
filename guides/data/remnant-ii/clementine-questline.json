@@ -1,0 +1,62 @@
+{
+  "slug": "clementine-questline",
+  "game": "remnant-ii",
+  "game_title": "Remnant II",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1282100/",
+  "query": "clementine questline in remnant ii: who clementine is and how overlord helps",
+  "title": "Remnant II Clementine Questline Guide | Overlord AI",
+  "meta_desc": "Learn about Clementine in Remnant II. Discover who she is, where to find her, and how the Overlord AI app helps you navigate her main story questline.",
+  "published_at": "2026-12-11",
+  "atlas": {
+    "app_id": "1282100",
+    "updated": "2026-11-15"
+  },
+  "intro": "Of all the characters you'll cross paths with in Remnant II, Clementine plays a central role in the main story. She is a key figure whose journey is deeply intertwined with the strange, shifting reality of The Labyrinth. Finding her marks a major milestone in your adventure.",
+  "intro_ref": [
+    "npc/clementine"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Clementine and Where Do You Find Her?",
+      "text": "You will first encounter Clementine within the eerie, blocky corridors of The Labyrinth, specifically in an area known as the Fractured Ingress. This location serves as a crucial checkpoint and a hub connecting to other dangerous domains. Clementine is not just a passive bystander; her presence signals a turning point in the overarching narrative, setting you on a path to restore balance to the worlds.",
+      "atlas_ref": [
+        "npc/clementine",
+        "rooms/fractured_ingress"
+      ]
+    },
+    {
+      "heading": "Clementine's Story: Restoring The Labyrinth",
+      "text": "Clementine's questline is a core part of the main campaign and revolves around her relationship with another powerful being, The Keeper. Her story is about mending a critical part of the universe. To see her journey through, you'll need to brave the challenges of The Labyrinth and overcome one of its most formidable guardians. The culmination of this effort is reuniting Clementine with The Keeper inside the Inner Sanctum, a pivotal event for the story. This path may also lead you to discover valuable items like the Shard Banded Ring, Energized Neck Coil, and Encrypted Ring.",
+      "atlas_ref": [
+        "npc/clementine",
+        "npc/the_keeper",
+        "loot/shard_banded_ring",
+        "loot/energized_neck_coil",
+        "loot/encrypted_ring"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guide for Clementine's story. When you first meet her, the app recognizes her and understands where you are in her questline. As you play, Overlord keeps track of your progress. It won't give you a long list of steps to follow; instead, it waits until you've reached the right place or moment before telling you what to do next. This way, you can focus on the game without worrying about missing a key interaction. If you're about to do something that could lock you out of the questline's progression, Overlord will give you a single heads-up to prevent it. Best of all, it never spoils anything beyond the immediate next step, letting you experience Clementine's journey as it unfolds.",
+      "atlas_ref": [
+        "npc/clementine"
+      ]
+    }
+  ],
+  "outro": "Meeting Clementine is essential to understanding the forces at play in Remnant II, and her quest will guide you through some of the game's most memorable moments.",
+  "outro_ref": [
+    "npc/clementine"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
