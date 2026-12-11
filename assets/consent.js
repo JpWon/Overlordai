@@ -19,11 +19,11 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
 
 /* Cookie consent (2026-10-16).
  *
- * The site's cookie-setting tags - Google Ads (gtag.js) and the Reddit Ads
- * pixel - no longer load from the page. Each page keeps its own queued calls
- * (gtag(...), rdt(...)); this file loads the scripts once consent allows, and
- * they replay the queue. (Rewardful was removed on 2026-11-26: Creem runs the
- * partner program now.)
+ * The site's cookie-setting tags - Google Ads (gtag.js), the Google Tag Manager
+ * container that carries Google Analytics, and the Reddit Ads pixel - no longer
+ * load from the page. Each page keeps its own queued calls (gtag(...), rdt(...));
+ * this file loads the scripts once consent allows, and they replay the queue.
+ * (Rewardful was removed on 2026-11-26: Creem runs the partner program now.)
  *
  *   EU / EEA / UK / Switzerland (by the browser's time zone): nothing loads until
  *     the visitor presses Accept on the banner.
@@ -37,6 +37,16 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
   "use strict";
   var KEY = "ovr-consent-v1";
   var GTAG_ID = "AW-18496558698";
+  /* Google Analytics (JP 2026-12-11) rides the Tag Manager container he set up in
+   * the Google account: GTM-NXS8WSDW, whose published GA4 tag is G-6RL45BXVPH.
+   * The container is fetched HERE and not with an inline
+   * <script async src=".../gtm.js?id=GTM-NXS8WSDW"> in each page's <head>, for two
+   * reasons: a visitor who has not agreed never downloads it (the same door the
+   * Ads tag goes through, and the same promise the banner makes), and the loader
+   * then exists in exactly one place instead of 57 copies. Do not paste a second
+   * gtm.js tag into a page - the container must load once, from this line. A page
+   * that does not load consent.js (confirm.html, lux.html) has no analytics. */
+  var GTM_ID = "GTM-NXS8WSDW";
   var loaded = false;
 
   // Queues, so page code can call these before (or without) the real scripts.
@@ -70,6 +80,9 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     if (loaded) return;
     loaded = true;
     addScript("https://www.googletagmanager.com/gtag/js?id=" + GTAG_ID, {});
+    // The Tag Manager container: Google Analytics (G-6RL45BXVPH inside it) and
+    // anything else published there. It reads the dataLayer the pages already fill.
+    addScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID, {});
     addScript("https://www.redditstatic.com/ads/pixel.js", {});
   }
 
