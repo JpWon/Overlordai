@@ -1,0 +1,65 @@
+{
+  "slug": "purple-robed-wolf-leader-questline",
+  "game": "phantom-blade-zero",
+  "game_title": "Phantom Blade Zero",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/4115450/",
+  "query": "purple-robed wolf leader questline in phantom blade zero: who purple-robed wolf leader is and how overlord helps",
+  "title": "Phantom Blade Zero: Purple-Robed Wolf Leader Questline",
+  "meta_desc": "Meet the Purple-Robed Wolf Leader in Myst's Tavern and start The Undying Heroic Spirit quest. Learn about this character and how Overlord AI can help.",
+  "published_at": "2026-12-12",
+  "atlas": {
+    "app_id": "4115450",
+    "updated": "2026-11-10"
+  },
+  "intro": "In the world of Phantom Blade Zero, you'll encounter many characters with their own stories. One of these figures is the Purple-Robed Wolf Leader. Finding him marks the beginning of a quest called The Undying Heroic Spirit, offering a chance to delve deeper into the lore of the land.",
+  "intro_ref": [
+    "npc/purple_robed_wolf_leader"
+  ],
+  "steps": [
+    {
+      "heading": "Meeting the Wolf Leader",
+      "text": "Your journey to meet the Purple-Robed Wolf Leader takes you to the Pangzhen region, specifically to a location known as Myst's Tavern. This tavern serves as a checkpoint and is a hub of activity, where you can also find other characters like Myst, Shopkeeper Niu, and the Leading Opera Actress. Inside the tavern, the Wolf Leader can be found waiting in a side room. Initiating a conversation with him here is what sets you on the path of The Undying Heroic Spirit quest.",
+      "atlas_ref": [
+        "npc/purple_robed_wolf_leader",
+        "rooms/myst_s_tavern",
+        "npc/myst",
+        "npc/shopkeeper_niu",
+        "npc/leading_opera_actress"
+      ]
+    },
+    {
+      "heading": "The Undying Heroic Spirit",
+      "text": "This questline centers on the Purple-Robed Wolf Leader and his story. While exploring Myst's Tavern, players can also discover various items, including a Huang Manor Key, Polished Forged Metal +7, and the Illusory Pipa. The quest involves interacting with the Wolf Leader to unfold a narrative about a heroic spirit that endures. The story progresses as you interact with the world and the character, revealing more about his purpose and past. The questline is contained within the region of Pangzhen, beginning at the tavern, which also connects onward to the Pavilion of Knowledge Crossroads.",
+      "atlas_ref": [
+        "npc/purple_robed_wolf_leader",
+        "loot/huang_manor_key",
+        "loot/polished_forged_metal_7",
+        "loot/illusory_pipa",
+        "rooms/myst_s_tavern"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Navigating NPC storylines like The Undying Heroic Spirit is easier with Overlord AI. Think of it as a live guidebook that assists you as you play. When you speak with the Purple-Robed Wolf Leader, Overlord recognizes him and understands where you are in his quest. It keeps track of your progress without you having to. When you arrive at the correct location for the next part of the story, Overlord will tell you what to do. To help you see the quest through, it gives you a single heads-up if a future action could potentially lock you out of finishing it. It provides guidance one step at a time, so you can enjoy the story without spoilers.",
+      "atlas_ref": [
+        "npc/purple_robed_wolf_leader"
+      ]
+    }
+  ],
+  "outro": "Seeking out the Purple-Robed Wolf Leader is a great way to experience one of the many side stories Phantom Blade Zero has to offer.",
+  "outro_ref": [
+    "npc/purple_robed_wolf_leader"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-voice-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-voice-phone.jpg",
+    "alt": "Overlord AI: a guidebook that talks. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
