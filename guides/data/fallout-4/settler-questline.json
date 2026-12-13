@@ -1,0 +1,54 @@
+{
+  "slug": "settler-questline",
+  "game": "fallout-4",
+  "game_title": "Fallout 4",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/377160/",
+  "query": "settler questline in fallout 4: who settler is and how overlord helps",
+  "title": "Fallout 4 Settler Quest Guide: Tenpines Bluff",
+  "meta_desc": "Learn about the Settler at Tenpines Bluff in Fallout 4. Discover their story about securing a settlement and how Overlord AI helps you navigate their quest.",
+  "published_at": "2026-12-13",
+  "atlas": {
+    "app_id": "377160",
+    "updated": "2026-11-16"
+  },
+  "intro": "In the North Central Commonwealth, you'll come across a small, fledgling settlement known as Tenpines Bluff. This optional area, which features a checkpoint bed for weary travelers, is home to a Settler with a serious problem. They represent one of the core experiences in the wasteland: helping everyday people survive and, in turn, building a network of allies and bases for yourself.",
+  "intro_ref": [
+    "npc/settler",
+    "rooms/tenpines_bluff"
+  ],
+  "steps": [
+    {
+      "heading": "Forging an Alliance",
+      "text": "The story of the Settler at Tenpines Bluff is one of survival and trust. They and their fellow inhabitants are struggling to secure their home against nearby threats. Their questline revolves around you proving your capabilities by dealing with these hostile forces. By helping them clear out the danger, you can earn their trust and forge a valuable alliance. Successfully aiding them brings the settlement under your control, granting you access to its workshop and the ability to build it up as you see fit. This location is also notable for its Tato plants, and you might find the traveling merchant Lucas Miller or even a suit of Power Armor nearby.",
+      "atlas_ref": [
+        "npc/settler",
+        "npc/lucas_miller",
+        "loot/power_armor",
+        "loot/tato"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guidebook for this and other quests. When you approach and speak with the Settler, Overlord recognizes them and the start of their quest. It discreetly keeps track of your progress, so you always know where you are in the storyline. When you arrive at the correct location for the next part of the quest, Overlord will tell you exactly what you need to do there. To help you avoid accidentally failing the mission, the AI will provide a single, timely heads-up if you are about to do something that could lock you out of completing it. It gives you the guidance you need for the immediate next step without ever spoiling the story or rewards that lie ahead.",
+      "atlas_ref": [
+        "npc/settler"
+      ]
+    }
+  ],
+  "outro": "Helping this Settler is a great introduction to building your presence in the Commonwealth, turning a vulnerable outpost into a thriving part of your network.",
+  "outro_ref": [
+    "npc/settler"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-levelup-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-levelup-phone.jpg",
+    "alt": "Overlord AI: level up faster. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
