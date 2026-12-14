@@ -1,0 +1,57 @@
+{
+  "slug": "how-to-beat-elden-beast",
+  "game": "elden-ring",
+  "game_title": "Elden Ring",
+  "game_page": "/eldenring.html",
+  "store_url": "https://store.steampowered.com/app/1245620/",
+  "query": "how to beat elden beast elden ring",
+  "title": "How to Beat the Elden Beast in Elden Ring",
+  "meta_desc": "A guide on how to beat the Elden Beast, the final boss in Elden Ring. Learn strategies for dodging its sword, rings, spears, and Elden Stars attacks.",
+  "published_at": "2026-12-14",
+  "atlas": {
+    "app_id": "1245620",
+    "updated": "2026-11-02"
+  },
+  "intro": "The Elden Beast is the ultimate final boss you will face in the game. It is found on the Stone Platform located inside the Erdtree at Leyndell, Ashen Capital. This encounter begins immediately after you defeat Radagon of the Golden Order, so be prepared for a consecutive fight with no rest in between. This massive, celestial creature presents a unique set of challenges with its powerful holy attacks and large arena, requiring patience and a solid understanding of its moveset to overcome.",
+  "intro_ref": [
+    "boss/elden_beast"
+  ],
+  "steps": [
+    {
+      "heading": "Dodging Sword Attacks",
+      "text": "The Elden Beast will often attack with its sword, and for the most part, these attacks are relatively straightforward to handle. The timing for its standard sword swings is fairly easy to learn, so you can dodge through them with good timing. Pay special attention to its repeating stabs, however, as these can be an exception to the rule and might be more difficult to avoid than its other melee attacks. Maintaining a safe distance can help you see these attacks coming and react accordingly.",
+      "atlas_ref": [
+        "boss/elden_beast"
+      ]
+    },
+    {
+      "heading": "Handling Golden Rings and Spears",
+      "text": "The boss will also use ranged holy attacks that cover a wide area. When it summons golden rings that close in on you, you can jump over them. This is an effective way to preserve your momentum and get out of the trap much quicker than trying to run out of the circle before it closes. For the Spear Showers attack, where multiple spears rain down from the sky, you can avoid taking damage by continuously running in a zig-zag pattern. This unpredictable movement makes it harder for the projectiles to track and hit you.",
+      "atlas_ref": [
+        "boss/elden_beast"
+      ]
+    },
+    {
+      "heading": "Countering Elden Stars",
+      "text": "One of the most dangerous attacks in the Elden Beast's arsenal is Elden Stars. If you cannot interrupt this move by staggering the boss, you will have to deal with a very tricky projectile. This attack inflicts consistent damage over time, which can quickly drain your health. The projectile will also gain speed and chase you more aggressively if it is allowed to travel in a straight line with minimal turning. To manage this, keep moving and try to force it into making sharp turns to slow it down while you contend with the boss's other actions.",
+      "atlas_ref": [
+        "boss/elden_beast"
+      ]
+    }
+  ],
+  "outro": "Understanding these key attacks is crucial for taking down the Elden Beast and finally completing your journey.",
+  "outro_ref": [
+    "boss/elden_beast"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-stuck-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-stuck-phone.jpg",
+    "alt": "Overlord AI: stuck? Get past the wall. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
