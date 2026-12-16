@@ -1,0 +1,54 @@
+{
+  "slug": "kerry-eurodyne-questline",
+  "game": "cyberpunk-2077",
+  "game_title": "Cyberpunk 2077",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1091500/",
+  "query": "kerry eurodyne questline in cyberpunk 2077: who kerry eurodyne is and how overlord helps",
+  "title": "Kerry Eurodyne Questline in Cyberpunk 2077: Who He Is & How Overlord AI Helps",
+  "meta_desc": "Meet Kerry Eurodyne in Cyberpunk 2077. Learn about this iconic rockerboy's story in North Oak and how Overlord AI helps you navigate his questline.",
+  "published_at": "2026-12-16",
+  "atlas": {
+    "app_id": "1091500",
+    "updated": "2026-11-02"
+  },
+  "intro": "Kerry Eurodyne is one of Night City's most famous rockerboys, a living legend from the band Samurai. For players looking to connect with a piece of the city's musical history, his questline offers a personal look into his life long after the band's glory days have passed. You first have the chance to meet him at his lavish mansion located in the exclusive North Oak district of Westbrook. This is where his personal story, which begins with a quest called 'Holdin' On', starts to unfold.",
+  "intro_ref": [
+    "npc/kerry_eurodyne",
+    "rooms/north_oak"
+  ],
+  "steps": [
+    {
+      "heading": "An Encore in North Oak",
+      "text": "Kerry Eurodyne's questline is a journey into his present-day life, exploring his struggles and passions as an artist in the opulent but isolating hills of North Oak. While the area itself is optional, visiting Kerry's estate opens up a series of events centered on him. As you progress through his story, your involvement will eventually lead you to acquire the Archangel, a powerful and iconic weapon connected to him. The entire storyline is a self-contained narrative that gives you a deeper appreciation for one of the city's most influential characters, taking you from his quiet mansion to new creative endeavors.",
+      "atlas_ref": [
+        "npc/kerry_eurodyne",
+        "rooms/north_oak",
+        "loot/archangel"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live game guide to make sure you don't miss a beat of Kerry's story. As soon as you meet Kerry, Overlord recognizes him and starts tracking your progress in his questline. It tells you the next step right when you get to the correct location, so you always know what's next without having to guess. The guide also gives you a single, timely heads-up if you are about to do something that could lock you out of the questline, letting you make an informed decision. Best of all, Overlord never spoils the story, only revealing what you need for your immediate next objective.",
+      "atlas_ref": [
+        "npc/kerry_eurodyne"
+      ]
+    }
+  ],
+  "outro": "Following Kerry's questline is a great way to experience a different side of Night City and earn a unique reward for your arsenal.",
+  "outro_ref": [
+    "npc/kerry_eurodyne",
+    "loot/archangel"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
