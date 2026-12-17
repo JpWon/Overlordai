@@ -1,0 +1,62 @@
+{
+  "slug": "eskel-questline",
+  "game": "the-witcher-3-wild-hunt",
+  "game_title": "The Witcher 3: Wild Hunt",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/292030/",
+  "query": "eskel questline in the witcher 3: wild hunt: who eskel is and how overlord helps",
+  "title": "Eskel in The Witcher 3: Wild Hunt | Overlord AI",
+  "meta_desc": "Learn about the witcher Eskel in The Witcher 3. Find out where you'll meet him and how Overlord AI helps you navigate his story in Kaer Morhen.",
+  "published_at": "2026-12-17",
+  "atlas": {
+    "app_id": "292030",
+    "updated": "2026-10-21"
+  },
+  "intro": "Eskel is a fellow witcher from the School of the Wolf, just like Geralt. He is one of the few witchers who survived the attack on Kaer Morhen years ago and still considers it his home. Players will find him within the ancient fortress of Kaer Morhen, a stronghold located in its own remote region.",
+  "intro_ref": [
+    "npc/eskel",
+    "rooms/kaer_morhen"
+  ],
+  "steps": [
+    {
+      "heading": "A Reunion of Witchers",
+      "text": "Eskel's story involves a reunion at the mountain fortress of Kaer Morhen. You will meet him in the keep's main hall or out in the courtyard while pursuing the main quests that take place there. He isn't alone; you will also find the sorceress Yennefer of Vengerberg and the notoriously grumpy witcher Lambert at the keep during these events. The story provides a glimpse into the lives and relationships of the last remaining witchers of the School of the Wolf in their home environment.",
+      "atlas_ref": [
+        "npc/eskel",
+        "npc/yennefer_of_vengerberg",
+        "npc/lambert"
+      ]
+    },
+    {
+      "heading": "Lost and Found at the Keep",
+      "text": "While at Kaer Morhen, the story also involves elements of discovery and rediscovery within the keep's walls. Various items connected to the location's history and its inhabitants can be found, including a book on the portrayal of witchers, Triss Merigold's lost earring, and a key to the fortress itself. These findings add depth to the time spent with Eskel and the others at their ancestral home.",
+      "atlas_ref": [
+        "loot/key_to_kaer_morhen",
+        "loot/triss_s_earring",
+        "loot/monstrum_or_a_portrayal_of_witchers_volume_2"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as a live game guidebook while you play. When you interact with Eskel, Overlord recognizes him and keeps track of where you are in his story. As you progress, it tells you what the next step is right when you need it, so you're never lost. It will give you a single heads-up if you are about to do something that could lock you out of completing the questline. The AI never spoils anything beyond the immediate next step, letting you experience the story for yourself.",
+      "atlas_ref": [
+        "npc/eskel"
+      ]
+    }
+  ],
+  "outro": "Meeting Eskel offers a rare look into Geralt's past and the brotherhood of witchers at the heart of their world.",
+  "outro_ref": [
+    "npc/eskel"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-finish-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-finish-phone.jpg",
+    "alt": "Overlord AI: finish the game you quit. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
