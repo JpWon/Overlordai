@@ -1,0 +1,59 @@
+{
+  "slug": "gordon-questline",
+  "game": "no-rest-for-the-wicked",
+  "game_title": "No Rest for the Wicked",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1371980/",
+  "query": "gordon questline in no rest for the wicked: who gordon is and how overlord helps",
+  "title": "No Rest for the Wicked: Gordon's Questline",
+  "meta_desc": "Find out who Gordon is in No Rest for the Wicked, where to meet him, what his story is about, and how the Overlord AI guide can help you with his quest.",
+  "published_at": "2026-12-18",
+  "atlas": {
+    "app_id": "1371980",
+    "updated": "2026-11-13"
+  },
+  "intro": "When you arrive in the main city of Sacrament, you'll find it's a place full of interesting characters. One person you should make a point to meet is Gordon, a cook who can become a valuable source of meals. Finding him isn't as simple as walking into a shop, however. His story begins with a rescue mission, which eventually leads to you gaining access to some very useful food recipes and dishes to help you on your journey through Isola Sacra.",
+  "intro_ref": [
+    "npc/gordon",
+    "rooms/sacrament"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Gordon and where do you find him?",
+      "text": "Gordon is the proprietor of a cookery in Sacrament. You first encounter his story through a side quest called \"The Innkeeper's Husband,\" which involves rescuing him from a place called The Shallows. Once you've successfully brought him back, he sets up his shop northwest of the town square in Sacrament. Visiting him there allows you to progress his personal questline.",
+      "atlas_ref": [
+        "npc/gordon",
+        "rooms/sacrament"
+      ]
+    },
+    {
+      "heading": "What is his story about?",
+      "text": "Gordon's storyline is centered around his culinary skills. By helping him, you unlock his potential as a cook for your benefit. The questline ultimately leads to you being able to get Mushroom Soup and other cooked meals from him. A major reward for seeing his story through is acquiring the Fruit Pie Recipe, which you can use to craft your own powerful food items. Essentially, his journey is about establishing his cookery and sharing his creations.",
+      "atlas_ref": [
+        "npc/gordon"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is a live game guidebook that helps you navigate the quests of Isola Sacra without spoiling the discovery. As you play, it recognizes when you're talking to Gordon and keeps track of where you are in his storyline. When you reach the correct location or meet the right conditions for the next part of the quest, Overlord gives you a simple, clear instruction on what to do. The app is also designed to give you a single heads-up if you are about to make a choice that could lock you out of completing the questline. It only ever shows you the immediate next step, ensuring the rest of Gordon's story remains a surprise.",
+      "atlas_ref": [
+        "npc/gordon"
+      ]
+    }
+  ],
+  "outro": "Following Gordon's story is a great way to unlock useful recipes and a reliable source of food in Sacrament.",
+  "outro_ref": [
+    "npc/gordon"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-stuck-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-stuck-phone.jpg",
+    "alt": "Overlord AI: stuck? Get past the wall. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
