@@ -1,0 +1,63 @@
+{
+  "slug": "adrianne-avenicci-questline",
+  "game": "the-elder-scrolls-v-skyrim-special-edition",
+  "game_title": "The Elder Scrolls V: Skyrim Special Edition",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/489830/",
+  "query": "adrianne avenicci questline in the elder scrolls v: skyrim special edition: who adrianne avenicci is and how overlord helps",
+  "title": "Skyrim: Adrianne Avenicci's Questline",
+  "meta_desc": "Find out about Adrianne Avenicci in Skyrim. Learn who she is, where to find her, what her quest involves, and how Overlord AI helps you navigate it.",
+  "published_at": "2026-12-19",
+  "atlas": {
+    "app_id": "489830",
+    "updated": "2026-10-20"
+  },
+  "intro": "When you first enter the bustling city of Whiterun, one of the first people you'll likely meet is Adrianne Avenicci, hard at work at her forge. As a dedicated blacksmith, she runs Warmaiden's, a shop conveniently located right near the city's main gates. Adrianne is a key vendor for anyone looking to get into crafting or just wanting to stock up on materials. She's a friendly face in a big city and an important part of Whiterun's local economy and defenses.",
+  "intro_ref": [
+    "npc/adrianne_avenicci",
+    "rooms/whiterun"
+  ],
+  "steps": [
+    {
+      "heading": "An Introduction to Smithing",
+      "text": "Beyond her role as a merchant selling blacksmithing goods, Adrianne Avenicci offers a simple delivery quest. By speaking with her, you can embark on a task that serves as a great introduction to the world of smithing in Skyrim. Her storyline is centered on the crafting and acquisition of fundamental blacksmithing items, as it involves getting materials like iron and steel ingots, as well as a basic iron dagger. This small errand introduces players to some of the core components of the game's crafting system, making it a valuable starting point for aspiring smiths.",
+      "atlas_ref": [
+        "npc/adrianne_avenicci"
+      ]
+    },
+    {
+      "heading": "The People of Whiterun",
+      "text": "While Adrianne's quest is self-contained, she is just one of many notable merchants and craftspeople who call Whiterun home. The city is a hub of commerce and activity where you can also find other skilled artisans like the alchemist Arcadia and the Skyforge's master smith, Eorlund Gray-Mane. The general goods trader Belethor also runs a well-known shop in the market. As you explore the city, you can discover lore and skill books such as 'The Armorer's Challenge' and 'Hallgerd's Tale', which add depth to the world and the trades practiced within it.",
+      "atlas_ref": [
+        "npc/arcadia",
+        "npc/belethor",
+        "npc/eorlund_gray_mane",
+        "loot/the_armorer_s_challenge",
+        "loot/hallgerd_s_tale",
+        "rooms/whiterun"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is a live guidebook that assists you as you play. When you encounter Adrianne Avenicci, the AI recognizes her and keeps track of your progress in her questline. It tells you what the next step is when you reach the correct location or trigger, so you always know what to do without getting lost. The guide will give you a single heads-up if you are about to do something that could lock you out of the quest's completion. Overlord is designed to help you without spoiling anything beyond what you need to know for your immediate next objective, ensuring you can enjoy the story as it unfolds.",
+      "atlas_ref": [
+        "npc/adrianne_avenicci"
+      ]
+    }
+  ],
+  "outro": "Meeting Adrianne Avenicci is a great way to get your footing in Whiterun and take your first steps into the rewarding world of blacksmithing in Skyrim.",
+  "outro_ref": [
+    "npc/adrianne_avenicci"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
