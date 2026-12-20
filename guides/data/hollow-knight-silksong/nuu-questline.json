@@ -1,0 +1,62 @@
+{
+  "slug": "nuu-questline",
+  "game": "hollow-knight-silksong",
+  "game_title": "Hollow Knight: Silksong",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1030300/",
+  "query": "nuu questline in hollow knight: silksong: who nuu is and how overlord helps",
+  "title": "Nuu's Questline in Hollow Knight: Silksong",
+  "meta_desc": "Meet Nuu in Greymoor's Halfway Home tavern. Learn about their journal quest in Silksong and how Overlord AI helps you navigate it without spoilers.",
+  "published_at": "2026-12-20",
+  "atlas": {
+    "app_id": "1030300",
+    "updated": "2026-11-16"
+  },
+  "intro": "In the world of Pharloom, you'll meet many unique characters, and Nuu is one you won't want to miss. You can find this character hanging out in the Halfway Home tavern, a key location within the Greymoor area.",
+  "intro_ref": [
+    "npc/nuu",
+    "rooms/greymoor"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Nuu?",
+      "text": "Nuu is a quest-giving NPC who you will first encounter in Greymoor. The Halfway Home tavern where you meet them serves as a checkpoint, complete with a bench for you to rest at. This tavern seems to be a bit of a hub, as you can also find other characters like Styx, Garmond, and Zaza there. Greymoor itself is a crossroads of sorts, connecting to the Far Fields, Bellhart, and Wisp Thicket, making the tavern a central spot in your travels.",
+      "atlas_ref": [
+        "npc/nuu",
+        "rooms/greymoor",
+        "npc/styx",
+        "npc/garmond_and_zaza"
+      ]
+    },
+    {
+      "heading": "The Journal Quest",
+      "text": "When you speak with Nuu, they will set you on a path involving a special journal quest. The story of this quest revolves around completing a series of \"wish objectives\" that Nuu presents to you. Following this storyline and fulfilling these objectives ultimately allows you to obtain some very useful items for your adventure: the Hunter's Journal and a Tool Pouch.",
+      "atlas_ref": [
+        "npc/nuu"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is a live guidebook that assists you as you play. When you're interacting with Nuu, the AI recognizes them and understands where you are in their questline. It keeps track of your progress and lets you know what the very next step is once you've reached the right location or trigger. Overlord will give you a single heads-up if you are about to make a decision that could lock you out of the rest of the quest, but it never spoils the story or tells you anything beyond what you need to do next.",
+      "atlas_ref": [
+        "npc/nuu"
+      ]
+    }
+  ],
+  "outro": "Interacting with Nuu opens up a significant quest centered in Greymoor, so be sure to pay them a visit when you find the Halfway Home tavern.",
+  "outro_ref": [
+    "npc/nuu",
+    "rooms/greymoor"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
