@@ -1,0 +1,58 @@
+{
+  "slug": "how-to-beat-elemer-of-the-briar",
+  "game": "elden-ring",
+  "game_title": "Elden Ring",
+  "game_page": "/eldenring.html",
+  "store_url": "https://store.steampowered.com/app/1245620/",
+  "query": "how to beat elemer of the briar elden ring",
+  "title": "How to Beat Elemer of the Briar in Elden Ring",
+  "meta_desc": "Learn key strategies to defeat Elemer of the Briar in The Shaded Castle. This guide covers how to dodge his main attacks and create openings.",
+  "published_at": "2026-12-21",
+  "atlas": {
+    "app_id": "1245620",
+    "updated": "2026-11-02"
+  },
+  "intro": "Elemer of the Briar is a formidable opponent found at The Shaded Castle, a derelict fortress located in the northern part of the Altus Plateau. Originally from a land called Eochaid, Elemer is clad in iron armor wrapped with thorns, which signify guilt. He is also known as the Bell Bearing Hunter. This boss presents a unique challenge with his telekinetically controlled sword and powerful shield.",
+  "intro_ref": [
+    "boss/elemer_of_the_briar",
+    "rooms/the_shaded_castle"
+  ],
+  "steps": [
+    {
+      "heading": "Baiting the Shield Slam",
+      "text": "You can manipulate Elemer's attack pattern to your advantage. By positioning yourself behind him and landing just a single attack, you can bait him into a repeatable shield slam cycle. Lighter weapons may allow for an uncharged heavy attack, and certain fast skills can also be used effectively in this window. This strategy can make the fight more predictable and create consistent openings for damage.",
+      "atlas_ref": [
+        "boss/elemer_of_the_briar"
+      ]
+    },
+    {
+      "heading": "Dodging the Grab Attack",
+      "text": "Elemer has a dangerous grab attack that can be tricky to avoid due to its delayed timing. The key is to wait until you see his hand actually begin to move toward you before you dodge. Rushing the dodge will likely get you caught. Alternatively, you can avoid the grab by creating enough distance between you and the boss or by being positioned behind him when he initiates the move.",
+      "atlas_ref": [
+        "boss/elemer_of_the_briar"
+      ]
+    },
+    {
+      "heading": "Countering the Blade Drill",
+      "text": "Another one of Elemer's signature moves is a lunging blade drill. This attack has significant reach and can be difficult to evade, especially if you try to roll to the right. To avoid taking damage, it is better to roll forward and to his left side. This will help you get clear of the attack's path and potentially give you a moment to counter-attack.",
+      "atlas_ref": [
+        "boss/elemer_of_the_briar"
+      ]
+    }
+  ],
+  "outro": "By learning the timing of his delayed grab and the correct direction to dodge his blade drill, you can overcome the challenge presented by this thorny executioner.",
+  "outro_ref": [
+    "boss/elemer_of_the_briar"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-hud-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-asset-hud-phone.jpg",
+    "alt": "Overlord AI: the answer, at a glance. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
