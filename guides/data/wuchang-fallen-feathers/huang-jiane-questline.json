@@ -1,0 +1,61 @@
+{
+  "slug": "huang-jiane-questline",
+  "game": "wuchang-fallen-feathers",
+  "game_title": "WUCHANG: Fallen Feathers",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/2277560/",
+  "query": "huang jian'e questline in wuchang: fallen feathers: who huang jian'e is and how overlord helps",
+  "title": "WUCHANG: Fallen Feathers - Huang Jian'e Questline Guide | Overlord AI",
+  "meta_desc": "Meet Huang Jian'e in Shu Sanctum. Learn about her quest for a Divine Gift and see how Overlord AI guides you through her story without spoilers.",
+  "published_at": "2026-12-22",
+  "atlas": {
+    "app_id": "2277560",
+    "updated": "2026-11-05"
+  },
+  "intro": "In the mysterious region of Worship's Rise, you'll find the Shu Sanctum, a significant location that requires you to overcome the Man-eating Dhutanga and find the Lightzen Key just to get inside. It's in this hard-won sanctuary that you can first meet Huang Jian'e, an important character with a compelling story to share.",
+  "intro_ref": [
+    "npc/huang_jian_e",
+    "rooms/shu_sanctum"
+  ],
+  "steps": [
+    {
+      "heading": "Who Is Huang Jian'e?",
+      "text": "You will find Huang Jian'e waiting on an upper balcony within the Shu Sanctum. As a non-player character, her story is discovered by interacting with her and providing her with the items she requests. She is a central figure in a questline that ultimately leads to obtaining a Divine Gift and the Zhenwu Hairpin, suggesting her story is tied to themes of piety, spiritual searching, and receiving a sacred blessing. Her presence in a major checkpoint area like the Shu Sanctum hints at her significance within the world's unfolding events.",
+      "atlas_ref": [
+        "npc/huang_jian_e",
+        "rooms/shu_sanctum"
+      ]
+    },
+    {
+      "heading": "Rewards and Discoveries",
+      "text": "While interacting with Huang Jian'e is a journey in itself, the area where you find her is also rich with discovery. Other notable items can be found in the same location, including the Empyrean Greataxe, a piece of loot called Un-Equilibrium, and a Bloodstained Letter. This collection of items suggests that the Shu Sanctum is a place of both sacred rites and past conflict, adding layers of environmental storytelling to your interactions with Huang Jian'e.",
+      "atlas_ref": [
+        "loot/un_equilibrium",
+        "loot/empyrean_greataxe",
+        "loot/bloodstained_letter"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is your live game guidebook, designed to help you experience Huang Jian'e's full story without getting stuck or missing out. When you talk to her, Overlord instantly recognizes who she is and where you are in her questline. It keeps track of your progress in the background as you play. When you arrive at the right place or trigger the next part of her story, Overlord provides a simple, clear prompt telling you what to do next. To make sure you don't accidentally get locked out of her quest, it will give you one heads-up for a critical moment that could close it off. It never spoils the story, only ever revealing the immediate next step so you can uncover the mystery yourself.",
+      "atlas_ref": [
+        "npc/huang_jian_e"
+      ]
+    }
+  ],
+  "outro": "Meeting Huang Jian'e provides a fascinating look into the spiritual world of WUCHANG: Fallen Feathers, making her a character worth seeking out in Worship's Rise.",
+  "outro_ref": [
+    "npc/huang_jian_e"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-gps-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-gps-phone.jpg",
+    "alt": "Overlord AI: know where to go next. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
