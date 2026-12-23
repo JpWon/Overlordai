@@ -1,0 +1,64 @@
+{
+  "slug": "rost-questline",
+  "game": "horizon-zero-dawn-remastered",
+  "game_title": "Horizon Zero Dawn Remastered",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/2561580/",
+  "query": "rost questline in horizon zero dawn remastered: who rost is and how overlord helps",
+  "title": "Horizon Zero Dawn Remastered: Rost's Questline",
+  "meta_desc": "Meet Rost, Aloy's mentor in Horizon Zero Dawn. Learn about his role in the prologue, where to find him, and how Overlord AI helps with his questline.",
+  "published_at": "2026-12-23",
+  "atlas": {
+    "app_id": "2561580",
+    "updated": "2026-10-28"
+  },
+  "intro": "Rost is one of the first and most important characters you will meet in the world of Horizon Zero Dawn. He is Aloy's guardian and mentor, guiding her through the early parts of her journey in the starting region known as the Sacred Lands. You will encounter him in The Embrace, a rugged and beautiful area that serves as the backdrop for the game's prologue.",
+  "intro_ref": [
+    "npc/rost",
+    "rooms/the_embrace"
+  ],
+  "steps": [
+    {
+      "heading": "An Outcast and a Mentor",
+      "text": "Rost's story is deeply intertwined with Aloy's upbringing as an outcast from the Nora tribe. His questline is a foundational experience, serving as the game's main prologue. Following him through The Embrace will introduce you to the essential skills needed to survive in this dangerous world. The time spent with Rost is a comprehensive tutorial on combat and survival techniques. Completing his training storyline provides you with fundamental equipment, including a Hunter Bow, preparing you for the challenges that lie ahead in the wider world.",
+      "atlas_ref": [
+        "npc/rost"
+      ]
+    },
+    {
+      "heading": "The World of The Embrace",
+      "text": "The Embrace is not just Rost's home but also a significant location filled with key points of interest and other characters. From Rost's Cabin, the area expands to include important Nora settlements like Mother's Heart and Mother's Cradle. While adventuring here, you'll also meet other individuals such as Karst, Thok, and Olara. The region is also rich with discoveries beyond Rost's immediate story, offering opportunities to find valuable gear like a Tripcaster, a Nora Silent Hunter Medium outfit, and collectibles like the Vantage datacache for the Air Combat Academy.",
+      "atlas_ref": [
+        "rooms/the_embrace",
+        "npc/karst",
+        "npc/thok",
+        "npc/olara",
+        "loot/tripcaster",
+        "loot/nora_silent_hunter_medium",
+        "loot/vantage_air_combat_academy"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is your live game guidebook for Horizon Zero Dawn Remastered. As you play, it recognizes when you are interacting with Rost and automatically keeps track of where you are in his questline. When you reach a new location or trigger the next part of his story, Overlord gives you the guidance for that single step right on your screen. It provides one helpful heads-up if you are about to do something that could lock you out of quest content, but it will never spoil what's coming beyond your immediate objective. With Overlord, you can experience Rost's journey seamlessly without missing a beat.",
+      "atlas_ref": [
+        "npc/rost"
+      ]
+    }
+  ],
+  "outro": "Meeting Rost is a memorable and vital part of starting your adventure, setting the stage for everything that follows in Horizon Zero Dawn.",
+  "outro_ref": [
+    "npc/rost"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
