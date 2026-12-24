@@ -1,0 +1,61 @@
+{
+  "slug": "obediah-hinton-questline",
+  "game": "red-dead-redemption-2",
+  "game_title": "Red Dead Redemption 2",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1174180/",
+  "query": "obediah hinton questline in red dead redemption 2: who obediah hinton is and how overlord helps",
+  "title": "Obediah Hinton Questline in Red Dead Redemption 2",
+  "meta_desc": "Discover the Obediah Hinton questline in RDR2. Learn who he is, where to find him in Butcher Creek, and how Overlord AI guides you through his story.",
+  "published_at": "2026-12-24",
+  "atlas": {
+    "app_id": "1174180",
+    "updated": "2026-11-16"
+  },
+  "intro": "In the remote woods of Roanoke Ridge, you can find the strange and isolated settlement of Butcher Creek. Among its residents is Obediah Hinton, a character whose personal story, known as 'The Wisdom of the Elders,' becomes available once you've completed the 'Fleeting Joy' mission in Chapter 5. To meet him, you'll need to approach him outside his cabin in this small, optional hamlet.",
+  "intro_ref": [
+    "npc/obediah_hinton",
+    "rooms/butcher_creek"
+  ],
+  "steps": [
+    {
+      "heading": "The Mysteries of Butcher Creek",
+      "text": "The questline involving Obediah Hinton centers around the strange occurrences and beliefs plaguing the people of Butcher Creek. The narrative introduces another mysterious figure, known simply as The Shaman, who plays a significant part in the local affairs. As you delve into the community's troubles, you'll uncover a story woven into the very fabric of this secluded settlement. The events here give a deeper look into the lives of those living on the fringes of the world, dealing with fears both real and imagined.",
+      "atlas_ref": [
+        "npc/obediah_hinton",
+        "npc/the_shaman"
+      ]
+    },
+    {
+      "heading": "Discoveries in Roanoke Ridge",
+      "text": "While navigating the area around Butcher Creek for this quest, you can also find a few notable collectibles. The region holds unique items, including a peculiar Pig Mask. Fans of collecting will be interested to know that two different Cigarette Cards are also located within the vicinity: the Percy Wood card and the Butcher Brothers card. Finding these adds another layer of exploration to your time spent in the unnerving atmosphere of Roanoke Ridge.",
+      "atlas_ref": [
+        "loot/pig_mask",
+        "loot/percy_wood_cigarette_card",
+        "loot/butcher_brothers_cigarette_card"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guidebook for this and other adventures. When you first speak with Obediah Hinton, Overlord recognizes him and activates guidance for his questline. It keeps track of your progress through the story without you having to do anything. As you move through the world, Overlord will let you know what the next step is right when you get to the correct location, so you're never lost. It also gives you a single, timely heads-up if you're about to do something that could lock you out of the quest. Most importantly, it will never spoil the story or tell you anything beyond the immediate next step, letting you experience the mysteries of Butcher Creek for yourself.",
+      "atlas_ref": [
+        "npc/obediah_hinton"
+      ]
+    }
+  ],
+  "outro": "Meeting Obediah Hinton opens up one of the game's more unsettling and memorable side stories, offering a unique glimpse into the folklore of the American frontier.",
+  "outro_ref": [
+    "npc/obediah_hinton"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
