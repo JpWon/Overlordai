@@ -1,0 +1,61 @@
+{
+  "slug": "carmen-questline",
+  "game": "marvels-spider-man-remastered",
+  "game_title": "Marvel's Spider-Man Remastered",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1817070/",
+  "query": "carmen questline in marvel's spider-man remastered: who carmen is and how overlord helps",
+  "title": "Carmen's Questline in Marvel's Spider-Man Remastered",
+  "meta_desc": "Meet Carmen in Midtown and begin the 'Spider-Man P.I.' side mission. Learn about this questline and see how Overlord AI can assist you as you play.",
+  "published_at": "2026-12-25",
+  "atlas": {
+    "app_id": "1817070",
+    "updated": "2026-11-01"
+  },
+  "intro": "In the bustling city of Manhattan, you'll encounter all sorts of people, but some have stories that draw Spider-Man into a more personal kind of mission. One such character is Carmen. She introduces a side mission that puts Spider-Man's detective skills to the test, offering a break from the main storyline to explore a smaller, more intimate narrative.",
+  "intro_ref": [
+    "npc/carmen"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Carmen and where do you find her?",
+      "text": "Carmen is a character you can meet in the Midtown district of Manhattan. Specifically, she can be found in Madison Square Park. Speaking with her is how you begin her unique side mission, titled 'Spider-Man P.I.'. This questline takes you away from the city-saving heroics for a moment and reframes Spider-Man as a private investigator, looking into a situation that requires a more delicate touch than just webs and punches. The mission is centered around a personal investigation, with the clues hinting at the everyday life and struggles of the person at its heart.",
+      "atlas_ref": [
+        "npc/carmen",
+        "rooms/midtown"
+      ]
+    },
+    {
+      "heading": "What is the 'Spider-Man P.I.' questline about?",
+      "text": "This side mission revolves around an investigation where Spider-Man follows a trail of personal effects. The story unfolds as you piece together a narrative from items left behind. The objects you discover tell a story of someone trying to build a life, touching on their academic goals with a college thesis and their efforts to find a place to live with an apartment application. Spider-Man's own involvement is marked by the presence of a Spider-Tracer, suggesting he's been tracking someone or something related to Carmen's case. The quest is less about combat and more about discovery, offering a glimpse into the life of an ordinary citizen through the extraordinary lens of Spider-Man's investigation.",
+      "atlas_ref": [
+        "npc/carmen",
+        "loot/apartment_application",
+        "loot/college_thesis",
+        "loot/spider_tracer"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guidebook for Marvel's Spider-Man Remastered. When you start talking to Carmen, Overlord recognizes her and activates its guidance for the 'Spider-Man P.I.' mission. It keeps track of where you are in her storyline without you having to do anything. As you progress, Overlord provides the next step right when you get to the location where it happens. To make sure you don't accidentally miss out on completing the quest, it also gives you a single, timely heads-up if you're about to do something that could lock you out of finishing her story. It's designed to help you through the quest without ever spoiling what's coming beyond your immediate next objective, letting you experience the investigation as it unfolds.",
+      "atlas_ref": [
+        "npc/carmen"
+      ]
+    }
+  ],
+  "outro": "Meeting Carmen provides a grounded, human story that adds depth to the world of Marvel's Spider-Man Remastered and showcases a different side of the hero's duties.",
+  "outro_ref": [
+    "npc/carmen"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-levelup-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-levelup-phone.jpg",
+    "alt": "Overlord AI: level up faster. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
