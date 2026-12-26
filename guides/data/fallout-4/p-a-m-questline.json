@@ -1,0 +1,61 @@
+{
+  "slug": "p-a-m-questline",
+  "game": "fallout-4",
+  "game_title": "Fallout 4",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/377160/",
+  "query": "p.a.m. questline in fallout 4: who p.a.m. is and how overlord helps",
+  "title": "Fallout 4 Questline: P.A.M.",
+  "meta_desc": "Meet P.A.M. in Fallout 4. Learn about this unique Railroad NPC, her questline for safehouses and caches, and how Overlord AI can guide you.",
+  "published_at": "2026-12-26",
+  "atlas": {
+    "app_id": "377160",
+    "updated": "2026-11-16"
+  },
+  "intro": "In the hidden headquarters of the Railroad, you'll find one of the Commonwealth's more unusual personalities. P.A.M. isn't your typical wasteland survivor, but this machine is a key asset to her faction and a source of important missions for any player who sides with them.",
+  "intro_ref": [
+    "npc/p_a_m"
+  ],
+  "steps": [
+    {
+      "heading": "The Railroad's Mainframe",
+      "text": "P.A.M., which stands for Predictive Analytic Machine, is an advanced AI you can interact with in the Railroad HQ. This base of operations is located within the Old North Church in the Greater Boston area. You will find her in her own terminal room. After you have officially joined the Railroad, P.A.M. becomes a mission dispatcher, offering you a series of side quests to aid the faction's cause. You'll find her in the same headquarters as other key Railroad members like Desdemona, Deacon, and Tinker Tom.",
+      "atlas_ref": [
+        "npc/p_a_m",
+        "rooms/old_north_church",
+        "npc/desdemona",
+        "npc/deacon",
+        "npc/tinker_tom"
+      ]
+    },
+    {
+      "heading": "Securing Assets for the Cause",
+      "text": "P.A.M.'s questline revolves around strengthening the Railroad's position in the Commonwealth through tactical operations. Her calculations and analysis generate missions that involve establishing new Mercer Safehouses and locating valuable DIA Caches. By undertaking these tasks, you help expand the Railroad's network and secure resources vital for their ongoing fight.",
+      "atlas_ref": [
+        "npc/p_a_m"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI is your live in-game guidebook for this questline. The moment you start a conversation with P.A.M., Overlord recognizes her and begins tracking your progress. It knows exactly where you are in her series of missions. When you arrive at the right location for the next part of a quest, Overlord tells you what to do. To help you experience the full story, it gives you a single heads-up if you are about to do something that could lock you out of her quests. It never spoils the story, only giving you information for the very next step.",
+      "atlas_ref": [
+        "npc/p_a_m"
+      ]
+    }
+  ],
+  "outro": "Interacting with P.A.M. provides a steady stream of objectives that help build the Railroad's presence across the map.",
+  "outro_ref": [
+    "npc/p_a_m"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-voice-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-asset-voice-phone.jpg",
+    "alt": "Overlord AI: a guidebook that talks. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
