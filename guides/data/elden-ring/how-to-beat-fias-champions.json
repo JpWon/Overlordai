@@ -1,0 +1,59 @@
+{
+  "slug": "how-to-beat-fias-champions",
+  "game": "elden-ring",
+  "game_title": "Elden Ring",
+  "game_page": "/eldenring.html",
+  "store_url": "https://store.steampowered.com/app/1245620/",
+  "query": "how to beat fia's champions in elden ring",
+  "title": "How to Beat Fia's Champions in Elden Ring",
+  "meta_desc": "Learn how to find and defeat the spectral phantoms known as Fia's Champions in the Deeproot Depths. This guide covers the encounter's phases.",
+  "published_at": "2026-12-27",
+  "atlas": {
+    "app_id": "1245620",
+    "updated": "2026-11-02"
+  },
+  "intro": "In the underground region known as the Deeproot Depths, you can find the boss encounter against Fia's Champions. This fight isn't against a single entity, but rather a series of phantoms summoned by Fia, the Deathbed Companion. Throughout her life, Fia embraced many champions, and in doing so, she collected small fragments of their vigor. These fragments were intended to bring warmth to fallen nobles or others. The boss encounter involves facing the spectral manifestations of those very champions.",
+  "intro_ref": [
+    "boss/fia_s_champions",
+    "rooms/deeproot_depths"
+  ],
+  "steps": [
+    {
+      "heading": "Finding the Champions",
+      "text": "The battle against Fia's Champions takes place in the Deeproot Depths, a vast underground area within the Lands Between. This region has its own map piece that, once collected, reveals the layout of the zone. The Deeproot Depths is a significant location that connects to several other areas, including the Siofra Aqueduct and the Altus Plateau, making it an important crossroads for explorers navigating the world below the surface.",
+      "atlas_ref": [
+        "rooms/deeproot_depths",
+        "boss/fia_s_champions"
+      ]
+    },
+    {
+      "heading": "The First Wave",
+      "text": "The encounter begins when Fia summons the first group of phantoms. These combatants are manifestations of the champion fragments she has accumulated over her lifetime. An interesting aspect of this ability is that Fia can summon these phantoms even if the original champion they are sourced from is already dead. This means the spirits you face are entirely under her control, called forth from the collective warmth and vigor she has gathered.",
+      "atlas_ref": [
+        "boss/fia_s_champions"
+      ]
+    },
+    {
+      "heading": "Sorcerer Rogier's Spectre",
+      "text": "After the initial group of champions is defeated, the fight transitions into its final phase. Fia will then summon one last opponent: a spectre of Sorcerer Rogier. This new phantom represents another one of the champions whose vigor Fia has absorbed. This concludes the sequence of spectral warriors called forth to defend her, presenting the final challenge of the encounter.",
+      "atlas_ref": [
+        "boss/fia_s_champions"
+      ]
+    }
+  ],
+  "outro": "Once Sorcerer Rogier's phantom is defeated, the battle with Fia's Champions will conclude.",
+  "outro_ref": [
+    "boss/fia_s_champions"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-hud-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-asset-hud-phone.jpg",
+    "alt": "Overlord AI: the answer, at a glance. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
