@@ -1,0 +1,52 @@
+{
+  "slug": "shira-questline",
+  "game": "dark-souls-iii",
+  "game_title": "DARK SOULS III",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/374320/",
+  "query": "shira questline in dark souls iii: who shira is and how overlord helps",
+  "title": "Dark Souls III: Shira's Questline Guide for Overlord AI",
+  "meta_desc": "Find out who Shira is, where to meet her in the Ringed City, and how Overlord AI helps you follow her questline in Dark Souls III.",
+  "published_at": "2026-12-28",
+  "atlas": {
+    "app_id": "374320",
+    "updated": "2026-10-17"
+  },
+  "intro": "Deep within the optional, late-game area known as The Ringed City, you can find a character named Shira, Knight of Filianore. She is a dedicated protector with a solemn duty, waiting behind a locked door for a champion to arrive. Finding her is just the beginning of a story that revolves around slaying one of the game's most formidable dragons.",
+  "intro_ref": [
+    "npc/shira",
+    "rooms/the_ringed_city"
+  ],
+  "steps": [
+    {
+      "heading": "Who Is Shira, Knight of Filianore?",
+      "text": "Shira is a knight you first encounter in the Ringed City, a treacherous land accessible only after defeating the Demon Prince. She remains secluded behind a large, sealed door before you reach the swampy section of the Ringed City Streets. When you speak to her, you'll learn that she has been waiting for someone to help her with a monumental task: she wants you to find and defeat the great dragon, Darkeater Midir. Her story is centered entirely around this challenging hunt for the fearsome beast. Pursuing her request can ultimately lead to obtaining several unique items, including the Sacred Chime of Filianore, a Titanite Slab, and the Crucifix of the Mad King.",
+      "atlas_ref": [
+        "npc/shira",
+        "rooms/the_ringed_city"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "When you're exploring the Ringed City, Overlord AI acts as a live game guide that helps you stay on track without spoiling the experience. When you find and talk to Shira for the first time, Overlord recognizes her and understands where you are in her questline. As you continue your journey, it keeps track of your progress. When you reach the right location or event, the app will tell you what the next step is to continue her story. It provides one heads-up if you are about to do something that could lock you out of the questline, giving you a chance to make an informed decision. Overlord is designed to only ever give you information about the immediate next step, so you can enjoy the discovery and challenge of the quest for yourself.",
+      "atlas_ref": [
+        "npc/shira"
+      ]
+    }
+  ],
+  "outro": "Meeting Shira and taking on her request is a memorable part of the final journey through the world of Dark Souls III.",
+  "outro_ref": [
+    "npc/shira"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
