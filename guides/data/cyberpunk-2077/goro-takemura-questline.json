@@ -1,0 +1,63 @@
+{
+  "slug": "goro-takemura-questline",
+  "game": "cyberpunk-2077",
+  "game_title": "Cyberpunk 2077",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/1091500/",
+  "query": "goro takemura questline in cyberpunk 2077: who goro takemura is and how overlord helps",
+  "title": "Cyberpunk 2077: Goro Takemura's Questline",
+  "meta_desc": "Learn about Goro Takemura in Cyberpunk 2077. Find out where his story begins, what it's about, and how Overlord AI helps you follow it.",
+  "published_at": "2026-12-29",
+  "atlas": {
+    "app_id": "1091500",
+    "updated": "2026-11-02"
+  },
+  "intro": "Goro Takemura is a central character in Cyberpunk 2077 whose personal story is tied directly to the game's main plot. Following his questline is essential for anyone looking to advance the primary narrative of their playthrough.",
+  "intro_ref": [
+    "npc/goro_takemura"
+  ],
+  "steps": [
+    {
+      "heading": "Your First Meeting",
+      "text": "You will first encounter Goro Takemura in Heywood, specifically within the Vista Del Rey area. The meeting takes place in a discreet location: Room 303 of an abandoned apartment building. This optional area of Heywood also features other points of interest like the El Pinche Pollo checkpoint and connects to Corpo Plaza, The Glen, and Rancho Coronado. While you're in the vicinity, you might also come across a local weapon vendor, a netrunner, and some notable loot including Skippy, a G-58 Dian, and a VST-37 Pozhar.",
+      "atlas_ref": [
+        "npc/goro_takemura",
+        "rooms/vista_del_rey",
+        "npc/weapon_vendor_vista_del_rey",
+        "npc/netrunner_vista_del_rey",
+        "loot/skippy",
+        "loot/g_58_dian",
+        "loot/vst_37_pozhar"
+      ]
+    },
+    {
+      "heading": "Advancing the Main Story",
+      "text": "Takemura's questline begins with a mission called \"Search and Destroy.\" Engaging with him and participating in his story is not just a side adventure; it is a direct path to making progress in the main quest of Cyberpunk 2077. His journey is woven into the core conflict of the game, making your interactions with him pivotal moments in your character's larger story.",
+      "atlas_ref": [
+        "npc/goro_takemura"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI acts as your live in-game guidebook for Goro Takemura's important questline. The moment you start a conversation with him, Overlord recognizes the character and keeps track of your current position in his story. It guides you to your next objective at the right time and place, so you always know where to go without having to search for answers. To help you navigate the critical moments, Overlord provides a single heads-up before a key event that could close off the questline. The AI never spoils anything beyond your immediate next step, ensuring the story unfolds naturally as you play.",
+      "atlas_ref": [
+        "npc/goro_takemura"
+      ]
+    }
+  ],
+  "outro": "Meeting Goro Takemura kicks off a crucial part of the game's central narrative, making his questline a memorable and significant experience.",
+  "outro_ref": [
+    "npc/goro_takemura"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-asset-npc-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-asset-npc-phone.jpg",
+    "alt": "Overlord AI: NPC questlines made easy. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
