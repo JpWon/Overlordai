@@ -1,0 +1,58 @@
+{
+  "slug": "ealdorman-questline",
+  "game": "the-witcher-3-wild-hunt",
+  "game_title": "The Witcher 3: Wild Hunt",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/292030/",
+  "query": "ealdorman questline in the witcher 3: wild hunt: who ealdorman is and how overlord helps",
+  "title": "The Witcher 3: Ealdorman's Quest | Overlord AI",
+  "meta_desc": "Meet the Ealdorman of Downwarren in The Witcher 3. Learn about his story involving a family dagger and how Overlord AI helps you navigate this Velen quest.",
+  "published_at": "2026-12-30",
+  "atlas": {
+    "app_id": "292030",
+    "updated": "2026-10-21"
+  },
+  "intro": "In the murky, dangerous land of Velen, you'll come across many locals with stories to tell. One such person is the Ealdorman of Downwarren. This village elder plays a role in the main story, but he also has a personal request for Geralt that sheds more light on the desperate lives of the people in this region.",
+  "intro_ref": [
+    "npc/ealdorman"
+  ],
+  "steps": [
+    {
+      "heading": "Who is the Ealdorman and Where to Find Him",
+      "text": "The Ealdorman is the leader of the small, struggling village of Downwarren in Velen. The village itself has a signpost you can use for fast travel and is situated near notable locations like Crookback Bog and the Whispering Hillock. You will first have the opportunity to speak with him while pursuing the main quests \"The Whispering Hillock\" or \"Ladies of the Wood,\" which take you directly into his community.",
+      "atlas_ref": [
+        "npc/ealdorman",
+        "rooms/downwarren"
+      ]
+    },
+    {
+      "heading": "The Ealdorman's Story",
+      "text": "As Geralt gets involved with the troubles plaguing Downwarren and the surrounding bog, the Ealdorman shares his own concerns. His story involves a request related to his family dagger, a personal matter that gives you another reason to brave the dangers of Velen. Completing this task for him leads to Geralt acquiring the dagger, concluding the old man's part of the tale.",
+      "atlas_ref": [
+        "npc/ealdorman"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord AI is your live game guidebook for quests like the Ealdorman's. As soon as you start a conversation with him, Overlord recognizes who he is and keeps track of your progress in his questline. When you're ready for the next part of his story and have reached the right place, it tells you exactly what the next step is. You'll get one important heads-up if a decision you're about to make could close off the questline for good. Overlord always respects the journey, so it never spoils anything beyond what you need to do next, letting you experience the story as it unfolds.",
+      "atlas_ref": [
+        "npc/ealdorman"
+      ]
+    }
+  ],
+  "outro": "Meeting the Ealdorman offers a small but memorable detour during your main adventures through the grim landscape of Velen.",
+  "outro_ref": [
+    "npc/ealdorman"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-stuck-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-stuck-phone.jpg",
+    "alt": "Overlord AI: stuck? Get past the wall. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
