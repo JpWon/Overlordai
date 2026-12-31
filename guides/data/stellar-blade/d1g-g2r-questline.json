@@ -1,0 +1,59 @@
+{
+  "slug": "d1g-g2r-questline",
+  "game": "stellar-blade",
+  "game_title": "Stellar Blade",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/3489700/",
+  "query": "d1g-g2r questline in stellar blade: who d1g-g2r is and how overlord helps",
+  "title": "Stellar Blade: D1G-g2r Questline Guide",
+  "meta_desc": "Meet D1G-g2r in Stellar Blade's Wasteland. Learn about his questline and see how the Overlord AI assistant helps you navigate his story without spoilers.",
+  "published_at": "2026-12-31",
+  "atlas": {
+    "app_id": "3489700",
+    "updated": "2026-11-07"
+  },
+  "intro": "In the vast Wasteland of Stellar Blade, you can come across a quirky drone named D1G-g2r. He’s not just another piece of forgotten tech; finding and helping him is part of a side quest that offers some unique rewards for EVE. This character provides a nice break from the main action with a puzzle and a bit of personality.",
+  "intro_ref": [
+    "npc/d1g_g2r"
+  ],
+  "steps": [
+    {
+      "heading": "Meeting the Trapped Drone",
+      "text": "You will first encounter D1G-g2r in the Scrapyard, which is an optional area within the Wasteland region. When you arrive, you'll find him in a tough spot, pinned down under a large crane. Freeing him involves figuring out a puzzle related to machines called Tickers, Buzzers, and Clunkers. His rescue is part of a side mission known as the \"Plan to Clean the Earth.\"",
+      "atlas_ref": [
+        "npc/d1g_g2r",
+        "rooms/scrapyard"
+      ]
+    },
+    {
+      "heading": "A Shop and New Opportunities",
+      "text": "Once you've successfully helped D1G-g2r, he shows his gratitude by opening up a shop for you. Interacting with him further can lead to acquiring some valuable items. His questline is a source for a Weapon Core, a distinctive Planet Diving Suit design pattern, and cosmetic accessories for EVE, including Oval Horn Rimmed Glasses and a set of Earrings.",
+      "atlas_ref": [
+        "npc/d1g_g2r"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord is your live game guidebook as you play Stellar Blade. When you first speak with D1G-g2r, Overlord recognizes him and starts tracking your progress in his questline automatically. It keeps you on the right path by telling you what your next step is, but only when you've reached the correct location or completed the previous part, so nothing is ever spoiled. If you're about to do something that might lock you out of completing D1G-g2r's story, Overlord will give you a single heads-up to prevent any mistakes. It guides you one step at a time, ensuring you can experience the entire questline without getting lost or missing out on any of the rewards.",
+      "atlas_ref": [
+        "npc/d1g_g2r"
+      ]
+    }
+  ],
+  "outro": "Finding D1G-g2r adds a fun diversion to your journey through the Wasteland, so keep an eye out for him in the Scrapyard.",
+  "outro_ref": [
+    "npc/d1g_g2r",
+    "rooms/scrapyard"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-loot-tall.jpg",
+    "shape": "tall",
+    "phone": "/assets/lux/banner-loot-phone.jpg",
+    "alt": "Overlord AI: find the loot you missed. Free 30-minute demo",
+    "width": 160,
+    "height": 600,
+    "href": "/"
+  }
+}
