@@ -1,0 +1,61 @@
+{
+  "slug": "viarmo-questline",
+  "game": "the-elder-scrolls-v-skyrim-special-edition",
+  "game_title": "The Elder Scrolls V: Skyrim Special Edition",
+  "game_page": "/soulslike.html",
+  "store_url": "https://store.steampowered.com/app/489830/",
+  "query": "viarmo questline in the elder scrolls v: skyrim special edition: who viarmo is and how overlord helps",
+  "title": "Skyrim: Viarmo and the Bards College Questline Guide",
+  "meta_desc": "Find out who Viarmo is, where to find him in Skyrim, what his story is about, and how Overlord AI helps you navigate the Bards College quests.",
+  "published_at": "2027-01-01",
+  "atlas": {
+    "app_id": "489830",
+    "updated": "2026-10-20"
+  },
+  "intro": "If you've ever wanted to join the ranks of Skyrim's most famous storytellers and musicians, your journey begins with Viarmo. He is the headmaster of the renowned Bards College, a central figure in the city of Solitude. Meeting him is the key to unlocking a series of quests tied to the college, offering a story path that is a bit different from the usual dragon-slaying and dungeon-crawling adventures found throughout the land.",
+  "intro_ref": [
+    "npc/viarmo"
+  ],
+  "steps": [
+    {
+      "heading": "Who is Viarmo and Where Can You Find Him?",
+      "text": "Viarmo is a key non-player character located in Solitude, the capital city of the Haafingar region. You will find him inside the Bards College, an institution dedicated to preserving the history and culture of Skyrim through song and tale. The city of Solitude is a major hub, home to many other characters like Beirand, Fihada, and Taarie, and it serves as a central point for many travels. Your first interaction with Viarmo is a formal one; speaking with him is how you can apply for admission into the college, setting the stage for the quests to come.",
+      "atlas_ref": [
+        "npc/viarmo",
+        "rooms/solitude",
+        "npc/beirand",
+        "npc/fihada",
+        "npc/taarie"
+      ]
+    },
+    {
+      "heading": "What is the Bards College Questline About?",
+      "text": "The story that unfolds after you meet Viarmo revolves entirely around the Bards College. By applying for admission, you'll be tasked with quests that support the college's goals and traditions. The narrative is about becoming a member of this respected faction and contributing to its legacy. Unlike many other questlines, this one is less about combat and more about discovery and performance, sending you out into the world on errands that are vital to the bards. It is a unique storyline that provides a deeper look into the cultural side of life in Skyrim and what it means to be a keeper of its histories.",
+      "atlas_ref": [
+        "npc/viarmo"
+      ]
+    },
+    {
+      "heading": "How Overlord helps with this questline",
+      "text": "Overlord acts as a live game guide while you play, making it easier to follow Viarmo's story without getting lost. When you talk to Viarmo, Overlord recognizes him and understands where you are in the Bards College questline. As you progress, the AI keeps track of your journey. When you reach the right location for your next objective, it tells you exactly what that next step is, so you're never left wondering what to do. The system will also provide a single heads-up if you are about to do something that could lock you out of the questline. Best of all, it never spoils the story, only revealing what you need to know for the immediate task ahead.",
+      "atlas_ref": [
+        "npc/viarmo"
+      ]
+    }
+  ],
+  "outro": "Meeting Viarmo is your ticket into a unique part of Skyrim's world, offering a chance to become a celebrated bard in your own right.",
+  "outro_ref": [
+    "npc/viarmo"
+  ],
+  "youtube_credits": [],
+  "wiki_credits": [],
+  "image": {
+    "src": "/assets/lux/banner-questline-wide.jpg",
+    "shape": "wide",
+    "phone": "/assets/lux/banner-questline-phone.jpg",
+    "alt": "Overlord AI: never break a questline. Free 30-minute demo",
+    "width": 728,
+    "height": 90,
+    "href": "/"
+  }
+}
